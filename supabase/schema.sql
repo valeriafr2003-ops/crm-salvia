@@ -145,3 +145,24 @@ alter table contact_source_link   enable row level security;
 alter table interaction           enable row level security;
 alter table review_queue          enable row level security;
 alter table segment               enable row level security;
+-- ---------- 9. REGISTRO DE CARGAS ----------
+-- Una fila por cada vez que se carga un archivo: cuántas filas traía,
+-- cuántas se cargaron y cuántos duplicados exactos se descartaron.
+create table import_log (
+  import_id                 bigserial primary key,
+  source_name               text not null,
+  file_name                 text not null,
+  rows_in_file              integer not null,
+  rows_loaded               integer not null,
+  exact_duplicates_skipped  integer not null,
+  loaded_at                 timestamptz not null default now()
+);
+alter table import_log enable row level security;
+
+-- ---------- 10. PERMISOS DEL SERVIDOR ----------
+-- Solo la clave secreta del servidor (service_role) puede leer y escribir.
+-- La clave pública del navegador no tiene acceso: RLS activado y sin políticas.
+grant select, insert, update, delete on all tables in schema public to service_role;
+grant usage, select on all sequences in schema public to service_role;
+alter default privileges in schema public grant select, insert, update, delete on tables to service_role;
+alter default privileges in schema public grant usage, select on sequences to service_role;

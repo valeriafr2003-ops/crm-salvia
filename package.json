@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "data:generate": "node scripts/generate-data.mjs",
+    "data:load": "node --env-file=.env.local scripts/load-data.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",

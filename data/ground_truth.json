@@ -1,0 +1,47 @@
+{
+  "semilla": 20261204,
+  "periodo": {
+    "desde": "2024-10-01",
+    "hasta": "2026-11-30"
+  },
+  "filas": {
+    "web_orders": 4152,
+    "store_sales": 6664,
+    "consultations": 598,
+    "product_catalog": 119
+  },
+  "personas_reales": {
+    "total_que_aparecen_en_los_datos": 1412,
+    "en_web_orders": 566,
+    "en_store_sales": 850,
+    "en_consultations": 391,
+    "en_una_sola_fuente": 1028,
+    "en_dos_fuentes": 373,
+    "en_las_tres_fuentes": 11,
+    "prospectos_consulta_sin_compra": 141
+  },
+  "tienda": {
+    "lineas_con_tarjeta": 3125,
+    "lineas_sin_tarjeta_pero_con_movil": 907,
+    "lineas_anonimas_sin_tarjeta_ni_movil": 2592,
+    "porcentaje_anonimas": 39.1
+  },
+  "errores_inyectados": {
+    "1_email_mayusculas_o_espacios_(filas)": 332,
+    "2_personas_con_dos_emails_y_mismo_movil": 30,
+    "3_telefono_en_formato_no_estandar_(filas)": 2074,
+    "4_nombre_con_tildes_o_mayusculas_alteradas_(filas)": 293,
+    "5_nombre_sin_segundo_apellido_(filas)": 229,
+    "6_formatos_de_fecha": {
+      "web_orders": "AAAA-MM-DD HH:MM:SS",
+      "store_sales": "DD/MM/AAAA HH:MM",
+      "consultations": "DD-MM-AAAA HH:MM"
+    },
+    "7_filas_duplicadas_exactas_en_tienda": 40,
+    "8_parejas_familiares_con_mismo_movil": 10,
+    "8b_de_ellas_con_el_mismo_nombre_de_pila": 2,
+    "9_movil_escrito_en_el_campo_nombre_(consultas)": 12,
+    "10_emails_invalidos_(filas)": 15,
+    "11_lineas_de_tienda_anonimas": 2592
+  }
+}
