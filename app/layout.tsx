@@ -24,6 +24,7 @@ const MENU = [
   { href: "/segmentos", texto: "Segmentos" },
   { href: "/calidad", texto: "Calidad" },
   { href: "/regla", texto: "Regla de identidad" },
+  { href: "/modelo", texto: "Modelo" },
 ];
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
