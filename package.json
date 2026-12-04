@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "data:generate": "node scripts/generate-data.mjs",
-    "data:load": "node --env-file=.env.local scripts/load-data.mjs"
+    "data:load": "node --env-file=.env.local scripts/load-data.mjs",
+    "test": "node --test scripts/",
+    "data:normalize-report": "node --env-file=.env.local scripts/normalize-report.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
