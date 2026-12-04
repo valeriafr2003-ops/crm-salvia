@@ -200,3 +200,7 @@ alter table resolution_run enable row level security;
 
 grant select, insert, update, delete on contact_identifier, resolution_run to service_role;
 grant usage, select on all sequences in schema public to service_role;
+
+-- ---------- 12. VISTAS CALCULADAS ----------
+-- Etapa, valor, recencia y reposición se calculan (no se guardan).
+-- El SQL está en supabase/views.sql

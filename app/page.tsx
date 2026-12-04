@@ -1,69 +1,98 @@
 import { Suspense } from "react";
+import Link from "next/link";
 import { connection } from "next/server";
-import { getSupabase } from "../lib/supabase";
+import { getSupabase } from "@/lib/supabase";
+import { ETAPAS, fecha, type Etapa } from "@/lib/crm";
+import { Dato } from "@/components/insignias";
 
-// Tablas del modelo de datos (supabase/schema.sql)
-const TABLAS = [
-  "contact",
-  "source_web_orders",
-  "source_store_sales",
-  "source_consultations",
-  "contact_source_link",
-  "interaction",
-  "product_catalog",
-  "review_queue",
-  "segment",
-];
+const ORDEN_ETAPAS: Etapa[] = ["prospect", "nueva", "recurrente", "inactiva"];
 
-async function RecuentoTablas() {
-  await connection(); // lee la base de datos en cada visita, sin caché
+async function Resumen() {
+  await connection(); // datos en vivo en cada visita, sin caché
   const supabase = getSupabase();
 
-  const filas = await Promise.all(
-    TABLAS.map(async (tabla) => {
-      const { count, error } = await supabase
-        .from(tabla)
-        .select("*", { count: "exact", head: true });
-      return { tabla, count: count ?? 0, error: error?.message };
-    })
-  );
+  // cuenta fichas de la vista; opcionalmente con una condición columna = valor o columna > 0
+  const contar = async (columna?: string, valor?: string | boolean, mayorQueCero = false) => {
+    let q = supabase.from("contact_summary").select("contact_id", { count: "exact", head: true });
+    if (columna) q = mayorQueCero ? q.gt(columna, 0) : q.eq(columna, valor as string | boolean);
+    const { count, error } = await q;
+    if (error) throw new Error(error.message);
+    return count ?? 0;
+  };
+
+  const [total, porEtapa, conEmail, conWhatsapp, marcaPropia, ultimaEjecucion] = await Promise.all([
+    contar(),
+    Promise.all(ORDEN_ETAPAS.map(async (e) => [e, await contar("lifecycle", e)] as const)),
+    contar("can_email", true),
+    contar("can_whatsapp", true),
+    contar("own_brand_spent", undefined, true),
+    supabase
+      .from("resolution_run")
+      .select("ran_at, source_rows, contacts_active, contacts_merged, review_rows, unresolved_rows")
+      .order("run_id", { ascending: false })
+      .limit(1)
+      .maybeSingle(),
+  ]);
+
+  const run = ultimaEjecucion.data;
+  const pct = (n: number) => (total ? `${Math.round((n / total) * 100)} % de ${total}` : "");
 
   return (
-    <table className="w-full border-collapse text-sm">
-      <thead>
-        <tr className="border-b text-left">
-          <th className="py-2">Tabla</th>
-          <th className="py-2 text-right">Filas</th>
-        </tr>
-      </thead>
-      <tbody>
-        {filas.map((f) => (
-          <tr key={f.tabla} className="border-b">
-            <td className="py-2 font-mono">{f.tabla}</td>
-            <td className="py-2 text-right">
-              {f.error ? (
-                <span className="text-red-600">Error: {f.error}</span>
-              ) : (
-                f.count
-              )}
-            </td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
+    <div className="space-y-8">
+      <section>
+        <h2 className="mb-3 font-semibold">Clientas por etapa</h2>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {porEtapa.map(([etapa, n]) => (
+            <Link key={etapa} href={`/clientas?etapa=${etapa}`} className="block hover:opacity-80">
+              <Dato titulo={ETAPAS[etapa].nombre} valor={n} nota={ETAPAS[etapa].explicacion} />
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <h2 className="mb-3 font-semibold">A quién podemos escribir</h2>
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <Dato titulo="Fichas activas" valor={total} nota="una por persona, tras unir los tres canales" />
+          <Dato titulo="Con permiso de email" valor={conEmail} nota={pct(conEmail)} />
+          <Dato titulo="Con permiso de WhatsApp" valor={conWhatsapp} nota={pct(conWhatsapp)} />
+        </div>
+      </section>
+
+      <section>
+        <h2 className="mb-3 font-semibold">Marca propia</h2>
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <Dato titulo="Han comprado Salvia Botanics" valor={marcaPropia} nota={pct(marcaPropia)} />
+        </div>
+      </section>
+
+      {run && (
+        <section className="rounded-lg border border-stone-200 bg-white p-4 text-sm">
+          <h2 className="mb-2 font-semibold">Última unificación de datos</h2>
+          <p className="text-stone-600">
+            {fecha(run.ran_at)}: {run.source_rows} filas de origen → {run.contacts_active} fichas activas,{" "}
+            {run.contacts_merged} fusiones, {run.review_rows} dudas en revisión y {run.unresolved_rows} filas sin
+            asignar (sobre todo ventas anónimas).{" "}
+            <Link href="/regla" className="text-emerald-800 underline">
+              Ver cómo se decide quién es quién
+            </Link>
+          </p>
+        </section>
+      )}
+    </div>
   );
 }
 
 export default function Home() {
   return (
-    <main className="mx-auto max-w-2xl p-10">
-      <h1 className="text-2xl font-semibold">CRM Parafarmacia Salvia</h1>
-      <p className="mt-1 mb-6 text-gray-500">
-        Prueba de conexión con la base de datos. Todos los datos son ficticios.
+    <div>
+      <h1 className="text-2xl font-semibold">Resumen</h1>
+      <p className="mt-1 mb-6 text-sm text-stone-500">
+        Tienda física, web y consultas unidas en una ficha por clienta. Datos ficticios.
       </p>
-      <Suspense fallback={<p>Cargando…</p>}>
-        <RecuentoTablas />
+      <Suspense fallback={<p className="text-stone-500">Cargando…</p>}>
+        <Resumen />
       </Suspense>
-    </main>
+    </div>
   );
 }
