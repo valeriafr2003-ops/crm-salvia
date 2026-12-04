@@ -16,6 +16,7 @@ export type Reglas = {
   disparador?: string;
   accion?: string;
   medicion?: string;
+  excluidas?: string[];
 };
 
 export type Segmento = { segment_id: number; name: string; description: string | null; rules: Reglas };
@@ -118,4 +119,77 @@ export async function leerSegmento(id: number): Promise<Segmento | null> {
     .maybeSingle();
   if (error) throw new Error(error.message);
   return data as Segmento | null;
+}
+
+// ---------- Constructor de segmentos (pantalla "Nuevo segmento") ----------
+// Los criterios llegan como parámetros de la URL y se convierten en la misma
+// regla JSON que se guarda. El canal es obligatorio: no hay forma de crear un
+// segmento sin filtro de permiso.
+
+export type Criterios = {
+  etapa: string;
+  compras_min: string;
+  compras_max: string;
+  gasto_min: string;
+  dias_sin_venir_min: string;
+  dias_sin_venir_max: string;
+  reposicion_dias: string;
+  marca_propia: string;
+  solo_tienda: string;
+  canal: string;
+};
+
+const ETAPAS_VALIDAS = ["prospect", "nueva", "recurrente", "inactiva"];
+const CANALES_CONSTRUCTOR = ["email_o_whatsapp", "email", "whatsapp"] as const;
+
+export function leerCriterios(p: Record<string, string | string[] | undefined>): Criterios {
+  const v = (k: string) => {
+    const x = p[k];
+    return (Array.isArray(x) ? x[0] : x ?? "").trim().slice(0, 20);
+  };
+  return {
+    etapa: v("etapa"),
+    compras_min: v("compras_min"),
+    compras_max: v("compras_max"),
+    gasto_min: v("gasto_min"),
+    dias_sin_venir_min: v("dias_sin_venir_min"),
+    dias_sin_venir_max: v("dias_sin_venir_max"),
+    reposicion_dias: v("reposicion_dias"),
+    marca_propia: v("marca_propia"),
+    solo_tienda: v("solo_tienda"),
+    canal: v("canal") || "email_o_whatsapp",
+  };
+}
+
+const numero = (t: string) => {
+  if (t === "") return null;
+  const n = Number(t.replace(",", "."));
+  return Number.isFinite(n) && n >= 0 && n <= 100000 ? n : null;
+};
+
+export function reglasDesdeCriterios(c: Criterios): Reglas {
+  const cond: Condicion[] = [];
+  if (ETAPAS_VALIDAS.includes(c.etapa)) cond.push({ campo: "lifecycle", op: "igual", valor: c.etapa });
+  const cmin = numero(c.compras_min);
+  const cmax = numero(c.compras_max);
+  if (cmin != null && cmax != null) cond.push({ campo: "purchases", op: "entre", valor: [cmin, cmax] });
+  else if (cmin != null) cond.push({ campo: "purchases", op: "mayor_o_igual", valor: cmin });
+  else if (cmax != null) cond.push({ campo: "purchases", op: "menor_o_igual", valor: cmax });
+  const gmin = numero(c.gasto_min);
+  if (gmin != null) cond.push({ campo: "total_spent", op: "mayor_o_igual", valor: gmin });
+  const dmin = numero(c.dias_sin_venir_min);
+  const dmax = numero(c.dias_sin_venir_max);
+  if (dmin != null && dmax != null) cond.push({ campo: "days_since_last", op: "entre", valor: [dmin, dmax] });
+  else if (dmin != null) cond.push({ campo: "days_since_last", op: "mayor_o_igual", valor: dmin });
+  else if (dmax != null) cond.push({ campo: "days_since_last", op: "menor_o_igual", valor: dmax });
+  const rep = numero(c.reposicion_dias);
+  if (rep != null) cond.push({ campo: "days_to_replenishment", op: "entre", valor: [0, rep] });
+  if (c.marca_propia === "si") cond.push({ campo: "own_brand_spent", op: "mayor_o_igual", valor: 0.01 });
+  if (c.marca_propia === "no") cond.push({ campo: "own_brand_spent", op: "igual", valor: 0 });
+  if (c.solo_tienda === "si") cond.push({ campo: "store_only", op: "igual", valor: true });
+  if (c.solo_tienda === "no") cond.push({ campo: "store_only", op: "igual", valor: false });
+  const canal = (CANALES_CONSTRUCTOR as readonly string[]).includes(c.canal)
+    ? (c.canal as Reglas["canal"])
+    : "email_o_whatsapp";
+  return { tipo: "segmento", canal, condiciones: cond };
 }

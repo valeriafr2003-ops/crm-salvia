@@ -58,6 +58,16 @@ async function Detalle({ params }: Pick<PageProps<"/segmentos/[id]">, "params">)
             <p>
               <b>Qué hace:</b> {r.accion}.
             </p>
+            {r.excluidas && r.excluidas.length > 0 && (
+              <div>
+                <b>Quién queda fuera:</b>
+                <ul className="list-disc pl-5">
+                  {r.excluidas.map((e) => (
+                    <li key={e}>{e}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
             <p>
               <b>Grupo de control:</b> {Math.round((r.grupo_control ?? 0) * 100)} % de las clientas, elegidas al azar
               (siempre las mismas), no reciben la acción.

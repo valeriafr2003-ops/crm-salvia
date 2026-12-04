@@ -46,7 +46,24 @@ insert into segment (name, description, rules) values
       { "campo": "store_only", "op": "igual", "valor": true },
       { "campo": "has_email", "op": "igual", "valor": false }
     ],
+    "excluidas": [
+      "quien ya tiene email (no hace falta pedírselo)",
+      "quien también compra en la web (ya lo da al hacer el pedido)",
+      "el grupo de control (10 %), para poder medir",
+      "las ventas anónimas sin tarjeta ni móvil (en caja no se la reconoce)"
+    ],
     "medicion": "% de clientas de las que conseguimos el email en 8 semanas: grupo que recibe la acción frente a grupo de control"
+  }'
+),
+(
+  'Prospect con permiso que nunca compró',
+  'Tienen ficha (sobre todo por una consulta) y permiso, pero nunca han comprado. Mensaje: secuencia de conversión; es la única audiencia en la que se justifica un descuento de bienvenida.',
+  '{
+    "tipo": "segmento",
+    "canal": "email_o_whatsapp",
+    "condiciones": [
+      { "campo": "purchases", "op": "igual", "valor": 0 }
+    ]
   }'
 )
 on conflict (name) do update
