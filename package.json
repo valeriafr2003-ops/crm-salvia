@@ -10,7 +10,8 @@
     "data:generate": "node scripts/generate-data.mjs",
     "data:load": "node --env-file=.env.local scripts/load-data.mjs",
     "test": "node --test scripts/",
-    "data:normalize-report": "node --env-file=.env.local scripts/normalize-report.mjs"
+    "data:normalize-report": "node --env-file=.env.local scripts/normalize-report.mjs",
+    "data:resolve": "node --env-file=.env.local scripts/resolve.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",

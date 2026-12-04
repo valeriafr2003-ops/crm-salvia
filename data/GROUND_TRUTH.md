@@ -44,5 +44,6 @@ Periodo: 2024-10-01 a 2026-11-30.
 | 9 | Móvil escrito en el campo del nombre (consultas) | 12 |
 | 10 | Emails inválidos (filas) | 15 |
 | 11 | Líneas de tienda anónimas | 2592 |
+| 12 | Personas que empiezan a dar su tarjeta en la web más tarde (provocan fusiones de fichas) | 13 |
 
 El archivo `truth_rows.csv` indica qué persona real hay detrás de cada fila. Sirve para comprobar si la resolución de identidad del CRM acierta.

@@ -1,7 +1,7 @@
 order_id,email,full_name,phone,loyalty_card,is_guest,is_gift,ordered_at,product,brand,amount_eur,consent_email
-W000001-1,jorgealvarez87@telefonica.net,Jorge Álvarez Muñoz,,1005273,false,false,2024-10-01 12:25:03,Chicco Toallitas Delicadas 72 uds,Chicco,3.28,false
+W000001-1,jorgealvarez87@telefonica.net,Jorge Álvarez Muñoz,,,false,false,2024-10-01 12:25:03,Chicco Toallitas Delicadas 72 uds,Chicco,3.28,false
 W000002-1,lauracabrera84@gmail.com,Laura Cabrera Martín,,,false,false,2024-10-01 21:22:04,Mustela Crema Pañal 1 2 3 100 ml,Mustela,9.90,false
-W000003-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2024-10-01 23:12:21,Pilexil Champú Anticaída 300 ml,Pilexil,10.90,false
+W000003-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2024-10-01 23:12:21,Pilexil Champú Anticaída 300 ml,Pilexil,10.90,false
 W000004-1,raquel.ortegaalvarez@gmail.com,Raquel Ortega Álvarez,,,false,false,2024-10-02 14:37:56,Lacer Pasta Dental 125 ml,Lacer,6.90,true
 W000004-2,raquel.ortegaalvarez@gmail.com,Raquel Ortega Álvarez,,,false,false,2024-10-02 14:37:56,Lacer Colutorio 500 ml,Lacer,8.50,true
 W000004-3,raquel.ortegaalvarez@gmail.com,Raquel Ortega Álvarez,,,false,false,2024-10-02 14:37:56,Uriage Bariéderm Cica-Crema 40 ml,Uriage,11.90,true
@@ -37,10 +37,10 @@ W000018-2,begona.leon85@yahoo.es,Begoña León Navarro,627-86-54-34,,false,false
 W000019-1,claudia.penarodriguez@gmail.com,CLAUDIA PEÑA RODRÍGUEZ,,,true,false,2024-10-21 23:42:11,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,15.90,true
 W000019-2,claudia.penarodriguez@gmail.com,CLAUDIA PEÑA RODRÍGUEZ,,,true,false,2024-10-21 23:42:11,Salvia Botanics Aceite Corporal Seco 100 ml,Salvia Botanics,11.90,true
 W000020-1,marta.martin58@gmail.com,MARTA MARTÍN CALVO,643764215,,false,false,2024-10-22 20:41:47,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,7.82,true
-W000021-1,bortega@hotmail.es,Beatriz Ortega Garrido,610 84 73 09,1002333,true,false,2024-10-22 22:00:11,"Arkopharma Melatonina 1,95 mg 30 comprimidos",Arkopharma,8.90,true
-W000021-2,"bortega@hotmail.es ",Beatriz Ortega Garrido,610 84 73 09,1002333,true,false,2024-10-22 22:00:11,Salvia Botanics Aceite Corporal Seco 100 ml,Salvia Botanics,9.88,true
-W000021-3,bortega@hotmail.es,Beatriz Ortega Garrido,610 84 73 09,1002333,true,false,2024-10-22 22:00:11,Mustela Crema Pañal 1 2 3 100 ml,Mustela,9.90,true
-W000021-4,bortega@hotmail.es,Beatriz Ortega Garrido,610 84 73 09,1002333,true,false,2024-10-22 22:00:11,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,8.90,true
+W000021-1,bortega@hotmail.es,Beatriz Ortega Garrido,610 84 73 09,,true,false,2024-10-22 22:00:11,"Arkopharma Melatonina 1,95 mg 30 comprimidos",Arkopharma,8.90,true
+W000021-2,"bortega@hotmail.es ",Beatriz Ortega Garrido,610 84 73 09,,true,false,2024-10-22 22:00:11,Salvia Botanics Aceite Corporal Seco 100 ml,Salvia Botanics,9.88,true
+W000021-3,bortega@hotmail.es,Beatriz Ortega Garrido,610 84 73 09,,true,false,2024-10-22 22:00:11,Mustela Crema Pañal 1 2 3 100 ml,Mustela,9.90,true
+W000021-4,bortega@hotmail.es,Beatriz Ortega Garrido,610 84 73 09,,true,false,2024-10-22 22:00:11,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,8.90,true
 W000022-1,martaperez@gmail.com,Marta Pérez Herrera,731140827,,false,false,2024-10-23 18:51:29,Mustela Hydra Bébé Leche Corporal 500 ml,Mustela,17.90,true
 W000023-1,claudiasuarez73@gmail.com,CLAUDIA SUAREZ MORENO,+34 684 735 467,,false,false,2024-10-25 00:38:43,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,13.90,true
 W000023-2,claudiasuarez73@gmail.com,CLAUDIA SUAREZ MORENO,+34 684 735 467,,false,false,2024-10-25 00:38:43,Neutrogena Hydro Boost Gel de Agua 50 ml,Neutrogena,13.02,true
@@ -49,7 +49,7 @@ W000024-1,teresamarin@gmail.com,Teresa Marín Fernández,,,true,false,2024-10-25
 W000025-1,carlota_alvarez@hotmail.com,Carlota Álvarez Álvarez,635 19 10 86,,false,false,2024-10-25 22:46:45,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,21.90,false
 W000025-2,carlota_alvarez@hotmail.com,Carlota Álvarez Álvarez,635 19 10 86,,false,false,2024-10-25 22:46:45,Uriage Bariéderm Cica-Crema 40 ml,Uriage,11.90,false
 W000026-1,"sofiafernandez84@hotmail.com ",Sofía Fernández Pérez,764 43 92 03,,false,false,2024-10-26 16:04:03,Ducray Anaphase+ Champú 400 ml,Ducray,19.90,true
-W000027-1,isabel.sanz@gmail.com,Isabel Sanz Alonso,+34 753 047 453,1000222,true,false,2024-10-26 16:17:18,Klorane Champú Seco a la Ortiga 150 ml,Klorane,10.90,true
+W000027-1,isabel.sanz@gmail.com,Isabel Sanz Alonso,+34 753 047 453,,true,false,2024-10-26 16:17:18,Klorane Champú Seco a la Ortiga 150 ml,Klorane,10.90,true
 W000028-1,claudia.penarodriguez@gmail.com,Claudia Peña Rodríguez,,,true,false,2024-10-28 00:10:07,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,19.27,true
 W000028-2,claudia.penarodriguez@gmail.com,Claudia Peña Rodríguez,,,true,false,2024-10-28 00:10:07,Salvia Botanics Sérum Hialurónico 30 ml,Salvia Botanics,14.90,true
 W000029-1,esthergallego84@telefonica.net,Esther Gallego Domínguez,639519493,,false,false,2024-10-28 08:56:11,Neovital Colágeno Bioactivo 30 sobres,Neovital,26.90,true
@@ -107,7 +107,7 @@ W000054-1,carmenlopez97@gmail.com,Carmen López Méndez,690 42 04 68,,false,fals
 W000055-1,DANIELCALVO95@GMAIL.COM,Daniel Calvo Castro,633601862,,true,false,2024-11-14 22:53:21,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,21.90,true
 W000056-1,marioortega71@outlook.es,Mario Ortega,+34 699 633 867,,false,false,2024-11-15 08:51:56,Eucerin Urea Repair Plus Loción 10% 400 ml,Eucerin,19.90,true
 W000057-1,raquel.ortegaalvarez@gmail.com,Raquel Ortega Álvarez,,,false,false,2024-11-15 20:16:11,Lacer Pasta Dental 125 ml,Lacer,6.90,true
-W000058-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2024-11-15 22:17:48,Vitis Encías Pasta 100 ml,Vitis,6.32,false
+W000058-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2024-11-15 22:17:48,Vitis Encías Pasta 100 ml,Vitis,6.32,false
 W000059-1,claudia.lozano23@gmail.com,Claudia Lozano Torres,,,false,false,2024-11-16 21:08:37,Lacer Colutorio 500 ml,Lacer,6.55,true
 W000060-1,franciscohernandez@hotmail.es,Francisco Hernández Márquez,662 13 46 25,,false,true,2024-11-16 21:40:35,Bioderma Sensibio H2O Agua Micelar 500 ml,Bioderma,14.95,false
 W000060-2,franciscohernandez@hotmail.es,Francisco Hernández Márquez,662 13 46 25,,false,false,2024-11-16 21:40:35,Bioderma Hydrabio Gel-Crema 40 ml,Bioderma,19.90,false
@@ -116,7 +116,7 @@ W000061-2,bcabrera@gmail.com,Blanca Cabrera Castillo,763-93-82-66,,true,false,20
 W000061-3,bcabrera@gmail.com,Blanca Cabrera Castillo,763-93-82-66,,true,false,2024-11-18 12:30:40,La Roche-Posay Effaclar Duo+M 40 ml,La Roche-Posay,21.50,true
 W000061-4,bcabrera@gmail.com,Blanca Cabrera Castillo,763-93-82-66,,true,false,2024-11-18 12:30:40,Solgar Biotina 60 cápsulas,Solgar,12.56,true
 W000062-1,begona.leon85@yahoo.es,Begoña León Navarro,627865434,,false,false,2024-11-18 23:43:43,Ducray Kelual DS Champú 100 ml,Ducray,15.90,true
-W000063-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2024-11-19 22:38:38,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,18.50,false
+W000063-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2024-11-19 22:38:38,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,18.50,false
 W000064-1,isabelnunez75@hotmail.com,Isabel Nunez Pena,,,false,false,2024-11-20 21:22:21,Sesderma C-Vit Liposomal Sérum 30 ml,Sesderma,34.90,true
 W000064-2,isabelnunez75@hotmail.com,Isabel Nunez Pena,,,false,true,2024-11-20 21:22:21,Avène Exfoliante Corporal 200 ml,Avène,13.90,true
 W000064-3,isabelnunez75@hotmail.com,Isabel Nunez Pena,,,false,false,2024-11-20 21:22:21,Salvia Botanics Crema de Manos Reparadora 50 ml,Salvia Botanics,5.50,true
@@ -134,11 +134,11 @@ W000072-1,nataliaramos@yahoo.es,Natalia Ramos Muñoz,698098530,,true,false,2024-
 W000072-2,nataliaramos@yahoo.es,Natalia Ramos Muñoz,698098530,,true,false,2024-11-25 21:08:55,Bioderma Hydrabio Gel-Crema 40 ml,Bioderma,15.92,true
 W000073-1,veronica.gutierrez@gmail.com,Verónica Gutiérrez Martínez,,,true,false,2024-11-26 12:24:11,Avène Pediatril Cold Cream 100 ml,Avène,11.60,true
 W000074-1,carmendominguez73@hotmail.com,Carmen Domínguez Serrano,655447471,,false,false,2024-11-27 23:35:52,Neovital Colágeno Bioactivo 30 sobres,Neovital,21.52,true
-W000075-1,ainhoa.sanchezgomez@gmail.com,Ainhoa Sánchez Gómez,647-25-43-10,1004430,false,false,2024-11-28 00:23:59,Chicco Toallitas Delicadas 72 uds,Chicco,3.12,true
+W000075-1,ainhoa.sanchezgomez@gmail.com,Ainhoa Sánchez Gómez,647-25-43-10,,false,false,2024-11-28 00:23:59,Chicco Toallitas Delicadas 72 uds,Chicco,3.12,true
 W000076-1,clozano@hotmail.com,Carmen Lozano Muñoz,754 39 22 73,,true,false,2024-11-28 08:07:36,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,7.92,true
-W000077-1,amparocruz@hotmail.com,Amparo Cruz Márquez,,1003469,false,false,2024-11-28 08:13:51,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,12.72,true
-W000077-2,amparocruz@hotmail.com,Amparo Cruz Márquez,,1003469,false,false,2024-11-28 08:13:51,Neovital Colágeno Bioactivo 30 sobres,Neovital,21.52,true
-W000077-3,amparocruz@hotmail.com,Amparo Cruz Márquez,,1003469,false,false,2024-11-28 08:13:51,Mustela Crema Pañal 1 2 3 100 ml,Mustela,7.92,true
+W000077-1,amparocruz@hotmail.com,Amparo Cruz Márquez,,,false,false,2024-11-28 08:13:51,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,12.72,true
+W000077-2,amparocruz@hotmail.com,Amparo Cruz Márquez,,,false,false,2024-11-28 08:13:51,Neovital Colágeno Bioactivo 30 sobres,Neovital,21.52,true
+W000077-3,amparocruz@hotmail.com,Amparo Cruz Márquez,,,false,false,2024-11-28 08:13:51,Mustela Crema Pañal 1 2 3 100 ml,Mustela,7.92,true
 W000078-1,ainhoamoreno84@gmail.com,Ainhoa Moreno Navarro,717136777,,false,false,2024-11-28 14:24:05,ISDIN Woman Antiestrías 250 ml,ISDIN,22.32,true
 W000078-2,ainhoamoreno84@gmail.com,Ainhoa Moreno Navarro,717136777,,false,false,2024-11-28 14:24:05,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,7.92,true
 W000078-3,ainhoamoreno84@gmail.com,Ainhoa Moreno Navarro,717136777,,false,false,2024-11-28 14:24:05,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,6.80,true
@@ -149,7 +149,7 @@ W000081-1,amparogonzalez@outlook.es,Amparo González Delgado,,,false,false,2024-
 W000082-1,maria.rodriguez@gmail.com,María Jesús Rodríguez Vázquez,,,true,false,2024-11-28 18:29:16,La Roche-Posay Lipikar Syndet AP+ 400 ml,La Roche-Posay,14.32,false
 W000083-1,victor.moralesromero@outlook.es,Víctor Morales Romero,641 66 36 13,,false,false,2024-11-28 20:08:32,CeraVe Crema Hidratante Corporal 454 g,CeraVe,14.32,true
 W000084-1,julia.diaz@gmail.com,Julia Díaz Moreno,,,false,false,2024-11-28 20:14:27,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,6.80,true
-W000085-1,jorgealvarez87@telefonica.net,Jorge Álvarez Muñoz,,1005273,false,false,2024-11-28 21:04:02,Olistic for Men 28 viales,Olistic,31.92,true
+W000085-1,jorgealvarez87@telefonica.net,Jorge Álvarez Muñoz,,,false,false,2024-11-28 21:04:02,Olistic for Men 28 viales,Olistic,31.92,true
 W000086-1,carmen.ramirez6@gmail.com,Carmen Ramírez Sanz,,,true,false,2024-11-28 21:18:34,ISDIN Isdinceutics Night Peel 30 ml,ISDIN,39.92,true
 W000086-2,carmen.ramirez6@gmail.com,Carmen Ramírez Sanz,,,true,false,2024-11-28 21:18:34,Salvia Botanics Crema Hidratante Ligera 50 ml,Salvia Botanics,10.32,true
 W000087-1,lmartinez@gmail.com,Lucía Martínez Pérez,753621888,,true,false,2024-11-28 22:03:21,CeraVe Crema Hidratante Corporal 454 g,CeraVe,14.32,true
@@ -159,7 +159,7 @@ W000088-3,lorena.morales@gmail.com,Lorena Morales Cano,656-04-35-42,,false,false
 W000088-4,lorena.morales@gmail.com,Lorena Morales Cano,656-04-35-42,,false,true,2024-11-28 22:26:05,Olistic for Women 28 viales,Olistic,31.92,true
 W000089-1,elena.cortes@gmail.com,Elena Cortés Cortés,,,true,false,2024-11-28 22:58:27,Vitis Encías Pasta 100 ml,Vitis,6.32,true
 W000089-2,elena.cortes@gmail.com,Elena Cortés Cortés,,,true,false,2024-11-28 22:58:27,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,15.12,true
-W000090-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2024-11-28 23:13:24,Oral-B Cabezales Recambio 4 uds,Oral-B,18.32,false
+W000090-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2024-11-28 23:13:24,Oral-B Cabezales Recambio 4 uds,Oral-B,18.32,false
 W000091-1,carmen.garridomunoz@gmail.com,Carmen  Garrido Muñoz,758-60-74-12,,false,false,2024-11-29 08:28:16,Mustela Maternité Crema Antiestrías 150 ml,Mustela,20.72,true
 W000091-2,carmen.garridomunoz@gmail.com,Carmen  Garrido Muñoz,758-60-74-12,,false,false,2024-11-29 08:28:16,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,14.80,true
 W000091-3,carmen.garridomunoz@gmail.com,Carmen  Garrido Muñoz,758-60-74-12,,false,false,2024-11-29 08:28:16,Avène Hydrance Aqua-Gel 50 ml,Avène,18.32,true
@@ -190,8 +190,8 @@ W000103-1,veronicablanco@gmail.com,Verónica Blanco Romero,630743887,,false,fals
 W000103-2,veronicablanco@gmail.com,Verónica Blanco Romero,630743887,,false,false,2024-11-29 22:14:01,Uriage Bébé 1ª Agua Limpiadora 500 ml,Uriage,11.12,true
 W000104-1,carmendominguez73@hotmail.com,Carmen Domínguez Serrano,655447471,,false,false,2024-11-29 22:25:35,Martiderm Platinum Photo-Age Ampollas 30 uds,Martiderm,33.52,true
 W000104-2,carmendominguez73@hotmail.com,Carmen Domínguez Serrano,655447471,,false,false,2024-11-29 22:25:35,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,7.12,true
-W000105-1,afernandez@icloud.com,Alejandro Fernández Márquez,653089432,1002138,false,false,2024-11-29 22:26:42,Neovital Colágeno Bioactivo 30 sobres,Neovital,21.52,true
-W000105-2,afernandez@icloud.com,Alejandro Fernández Márquez,653089432,1002138,false,false,2024-11-29 22:26:42,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,15.92,true
+W000105-1,afernandez@icloud.com,Alejandro Fernández Márquez,653089432,,false,false,2024-11-29 22:26:42,Neovital Colágeno Bioactivo 30 sobres,Neovital,21.52,true
+W000105-2,afernandez@icloud.com,Alejandro Fernández Márquez,653089432,,false,false,2024-11-29 22:26:42,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,15.92,true
 W000106-1,raquelortiz80@gmail.com,Raquel Ortiz,,,false,false,2024-11-29 23:58:23,Gum Cepillo Interdental 8 uds,Gum,6.00,true
 W000107-1,claudia.moreno@outlook.es,Claudia Moreno Gil,,,true,false,2024-11-30 00:54:05,Oral-B Cabezales Recambio 4 uds,Oral-B,18.32,true
 W000108-1,marina.leon68@gmail.com,Marina León Santos,689 51 01 59,,false,false,2024-11-30 08:18:24,La Roche-Posay Effaclar Gel Limpiador 400 ml,La Roche-Posay,13.20,true
@@ -231,7 +231,7 @@ W000124-1,MARINA_CRUZ@GMAIL.COM,Marina Cruz,677 56 99 41,,true,false,2024-12-01 
 W000124-2,marina_cruz@gmail.com,Marina Cruz,677 56 99 41,,true,true,2024-12-01 20:56:14,Lazartigue Champú Clear 250 ml,Lazartigue,14.32,true
 W000125-1,rosalopez91@yahoo.es,Rosa  López Cruz,+34 690 541 166,,true,false,2024-12-01 20:57:45,Salvia Botanics Colágeno + Ácido Hialurónico 30 sobres,Salvia Botanics,14.32,true
 W000125-2,Rosalopez91@yahoo.es,Rosa  López Cruz,+34 690 541 166,,true,false,2024-12-01 20:57:45,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,15.92,true
-W000126-1,rosa.martinezpena@hotmail.es,Rosa Martínez Peña,+34 614 479 555,1003244,true,false,2024-12-01 21:07:08,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,8.72,true
+W000126-1,rosa.martinezpena@hotmail.es,Rosa Martínez Peña,+34 614 479 555,,true,false,2024-12-01 21:07:08,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,8.72,true
 W000127-1,begona.leon85@yahoo.es,Begoña León Navarro,627865434,,false,false,2024-12-01 21:08:17,ISDIN Lambdapil Anticaída Cápsulas 60 uds,ISDIN,23.92,true
 W000127-2,begona.leon85@yahoo.es,Begoña León Navarro,627865434,,false,false,2024-12-01 21:08:17,Lacer Pasta Dental 125 ml,Lacer,5.52,true
 W000128-1,amparo_romero@gmail.com,AMPARO ROMERO DÍAZ,633-48-07-30,,true,true,2024-12-01 21:25:56,Salvia Botanics Sérum Hialurónico 30 ml,Salvia Botanics,11.92,true
@@ -239,7 +239,7 @@ W000128-2,amparo_romero@gmail.com,AMPARO ROMERO DÍAZ,633-48-07-30,,true,false,2
 W000129-1," javiermartinez@telefonica.net",Javier Martínez Cortés,761 00 21 40,,false,false,2024-12-01 21:31:47,Sesderma Azelac Ru Mascarilla Exfoliante 75 ml,Sesderma,19.92,false
 W000130-1,andres_sanz@hotmail.com,Andrés Sanz Blanco,690-66-05-01,,false,false,2024-12-01 22:17:14,Lacer Pasta Dental 125 ml,Lacer,5.52,false
 W000131-1,teresamunoz88@gmail.com,Teresa  Muñoz Gutiérrez,686 50 41 38,1006373,false,false,2024-12-01 22:51:33,Salvia Botanics Aceite Corporal Seco 100 ml,Salvia Botanics,9.52,true
-W000132-1,lorena_hernandez@icloud.com,Lorena Hernández Blanco,686243558,1000805,false,false,2024-12-01 23:07:57,La Roche-Posay Lipikar Baume AP+M 400 ml,La Roche-Posay,19.92,true
+W000132-1,lorena_hernandez@icloud.com,Lorena Hernández Blanco,686243558,,false,false,2024-12-01 23:07:57,La Roche-Posay Lipikar Baume AP+M 400 ml,La Roche-Posay,19.92,true
 W000133-1,ADRIANA.PRIETO1@HOTMAIL.COM,Adriana Prieto Muñoz,670962484,,true,false,2024-12-01 23:42:17,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,7.92,true
 W000133-2,adriana.prieto1@hotmail.com,Adriana Prieto Muñoz,670962484,,true,false,2024-12-01 23:42:17,Oral-B Cabezales Recambio 4 uds,Oral-B,18.32,true
 W000134-1,miguelcabrera80@yahoo.es,Miguel Cabrera Prieto,681-32-92-28,,false,false,2024-12-02 00:47:50,Salvia Botanics Aceite Corporal Seco 100 ml,Salvia Botanics,9.52,true
@@ -274,7 +274,7 @@ W000148-1,teresa.rodriguez71@gmail.com,Teresa Rodriguez Perez,0034693010779,,tru
 W000148-2,teresa.rodriguez71@gmail.com,Teresa Rodriguez Perez,0034693010779,,true,false,2024-12-02 21:34:33,Mustela Crema Pañal 1 2 3 100 ml,Mustela,7.92,true
 W000149-1,jcalvo@gmail.com,Jesús Calvo Fernández,,1004256,false,false,2024-12-02 21:37:44,Uriage Exfoliante Suave Facial 50 ml,Uriage,10.32,true
 W000150-1,juliacastillo96@gmail.com,Julia Castillo Márquez,,1004715,true,false,2024-12-02 22:10:56,Avène Pediatril Cold Cream 100 ml,Avène,11.60,true
-W000151-1,malonso@hotmail.es,Mercedes Alonso Herrera,622 93 10 44,1005009,false,false,2024-12-02 22:23:33,Salvia Botanics Sérum Hialurónico 30 ml,Salvia Botanics,11.92,false
+W000151-1,malonso@hotmail.es,Mercedes Alonso Herrera,622 93 10 44,,false,false,2024-12-02 22:23:33,Salvia Botanics Sérum Hialurónico 30 ml,Salvia Botanics,11.92,false
 W000152-1,paula.romerocano@gmail.com,Paula Romero Cano,625034124,,false,true,2024-12-02 22:24:01,Neutrogena Hydro Boost Gel de Agua 50 ml,Neutrogena,12.40,true
 W000152-2,paula.romerocano@gmail.com,Paula Romero Cano,625034124,,false,true,2024-12-02 22:24:01,Mustela Hydra Bébé Leche Corporal 500 ml,Mustela,14.32,true
 W000152-3,paula.romerocano@gmail.com,Paula Romero Cano,625034124,,false,false,2024-12-02 22:24:01,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,15.12,true
@@ -293,20 +293,20 @@ W000159-1,franciscohernandez@hotmail.es,Francisco Hernández Márquez,662134625,
 W000159-2,Franciscohernandez@hotmail.es,Francisco Hernández Márquez,662134625,,false,false,2024-12-05 18:07:00,Avène Cleanance Gel Limpiador 400 ml,Avène,13.64,false
 W000159-3,franciscohernandez@hotmail.es,Francisco Hernández Márquez,662134625,,false,true,2024-12-05 18:07:00,Uriage Exfoliante Suave Facial 50 ml,Uriage,12.90,false
 W000160-1,agonzalez@gmail.com,Ana Belén González Cruz,680831947,,false,false,2024-12-05 22:29:12,Vitis Encías Pasta 100 ml,Vitis,7.90,false
-W000161-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2024-12-06 16:04:28,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,8.50,true
+W000161-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2024-12-06 16:04:28,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,8.50,true
 W000162-1,manuelgallego91@hotmail.com,Manuel Gallego Navarro,681537337,,true,false,2024-12-06 21:14:40,Avène Cicalfate+ Crema Reparadora 40 ml,Avène,12.90,false
 W000163-1,daniel.vidal50@gmail.com,Daniel Vidal Guerrero,671496165,,true,false,2024-12-06 21:27:49,Chicco Toallitas Delicadas 72 uds,Chicco,3.90,false
 W000163-2,daniel.vidal50@gmail.com,Daniel Vidal Guerrero,671496165,,true,false,2024-12-06 21:27:49,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,21.90,false
 W000164-1,carlota.perezvidal@gmail.com,Carlota Pérez Vidal,,,false,true,2024-12-06 22:07:15,Mustela Crema Pañal 1 2 3 100 ml,Mustela,9.90,true
 W000165-1,RAQUELBLANCO@GMAIL.COM,Raquel Blanco Morales,696803976,,false,true,2024-12-06 23:16:07,Mustela Crema Pañal 1 2 3 100 ml,Mustela,9.90,true
-W000166-1,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,1001094,true,false,2024-12-07 21:50:12,La Roche-Posay Hyalu B5 Sérum 30 ml,La Roche-Posay,39.90,false
+W000166-1,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,,true,false,2024-12-07 21:50:12,La Roche-Posay Hyalu B5 Sérum 30 ml,La Roche-Posay,39.90,false
 W000167-1,noelia.fernandez78@gmail.com,Noelia Fernández Prieto,643 95 05 04,,true,true,2024-12-07 21:53:23,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,13.90,true
 W000167-2,noelia.fernandez78@gmail.com,Noelia Fernández Prieto,643 95 05 04,,true,false,2024-12-07 21:53:23,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,true
 W000167-3,noelia.fernandez78@gmail.com,Noelia Fernández Prieto,643 95 05 04,,true,false,2024-12-07 21:53:23,La Roche-Posay Toleriane Sensitive 40 ml,La Roche-Posay,19.90,true
 W000167-4,noelia.fernandez78@gmail.com,Noelia Fernández Prieto,643 95 05 04,,true,false,2024-12-07 21:53:23,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,22.90,true
-W000168-1,isabel.ruiz@gmail.com,ISABEL RUIZ IGLESIAS,697 12 14 54,1005281,true,false,2024-12-08 14:04:53,ISDIN Post-Solar After Sun Spray 200 ml,ISDIN,15.90,true
-W000168-2,isabel.ruiz@gmail.com,ISABEL RUIZ IGLESIAS,697 12 14 54,1005281,true,false,2024-12-08 14:04:53,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,9.90,true
-W000168-3,isabel.ruiz@gmail.com,ISABEL RUIZ IGLESIAS,697 12 14 54,1005281,true,false,2024-12-08 14:04:53,Avène Agua Termal Spray 300 ml,Avène,12.50,true
+W000168-1,isabel.ruiz@gmail.com,ISABEL RUIZ IGLESIAS,697 12 14 54,,true,false,2024-12-08 14:04:53,ISDIN Post-Solar After Sun Spray 200 ml,ISDIN,15.90,true
+W000168-2,isabel.ruiz@gmail.com,ISABEL RUIZ IGLESIAS,697 12 14 54,,true,false,2024-12-08 14:04:53,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,9.90,true
+W000168-3,isabel.ruiz@gmail.com,ISABEL RUIZ IGLESIAS,697 12 14 54,,true,false,2024-12-08 14:04:53,Avène Agua Termal Spray 300 ml,Avène,12.50,true
 W000169-1,bcabrera@gmail.com,Blanca Cabrera Castillo,763938266,,true,true,2024-12-08 21:05:48,"Arkopharma Melatonina 1,95 mg 30 comprimidos",Arkopharma,8.90,true
 W000169-2,bcabrera@gmail.com,Blanca Cabrera Castillo,763938266,,true,false,2024-12-08 21:05:48,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,16.12,true
 W000170-1,anagutierrez79@hotmail.es,Ana Gutiérrez Guerrero,728447552,,false,false,2024-12-08 22:20:02,ISDIN Isdinceutics Flavo-C Ampollas 10 uds,ISDIN,29.90,true
@@ -314,11 +314,11 @@ W000170-2,anagutierrez79@hotmail.es,Ana Gutiérrez Guerrero,728447552,,false,fal
 W000170-3,anagutierrez79@hotmail.es,Ana Gutiérrez Guerrero,728447552,,false,false,2024-12-08 22:20:02,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,true
 W000171-1,noeliaalvarez86@hotmail.com,Noelia Álvarez Vázquez,626260990,,false,false,2024-12-08 23:16:46,Ducray Kelual DS Champú 100 ml,Ducray,13.67,false
 W000172-1,sofiafernandez84@hotmail.com,Sofía Fernández Pérez,764439203,,false,false,2024-12-10 10:26:07,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,true
-W000173-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2024-12-10 16:34:13,Vichy Dercos Champú Energizante 400 ml,Vichy,17.50,true
-W000173-2,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2024-12-10 16:34:13,Klorane Champú Seco a la Ortiga 150 ml,Klorane,10.90,true
-W000173-3,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2024-12-10 16:34:13,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,8.51,true
-W000174-1,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,1001094,true,false,2024-12-10 20:05:43,La Roche-Posay Lipikar Syndet AP+ 400 ml,La Roche-Posay,17.90,false
-W000174-2,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,1001094,true,false,2024-12-10 20:05:43,Ducray Anaphase+ Champú 400 ml,Ducray,19.90,false
+W000173-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2024-12-10 16:34:13,Vichy Dercos Champú Energizante 400 ml,Vichy,17.50,true
+W000173-2,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2024-12-10 16:34:13,Klorane Champú Seco a la Ortiga 150 ml,Klorane,10.90,true
+W000173-3,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2024-12-10 16:34:13,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,8.51,true
+W000174-1,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,,true,false,2024-12-10 20:05:43,La Roche-Posay Lipikar Syndet AP+ 400 ml,La Roche-Posay,17.90,false
+W000174-2,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,,true,false,2024-12-10 20:05:43,Ducray Anaphase+ Champú 400 ml,Ducray,19.90,false
 W000175-1,aguerrero@hotmail.com,Adrián Guerrero Núñez,0034648387727,,true,true,2024-12-10 22:23:32,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,21.90,true
 W000176-1,amolina@gmail.com,Amparo Molina Muñoz,632196317,,false,false,2024-12-11 08:42:48,SVR Ampoule [B3] Hydra 30 ml,SVR,29.90,true
 W000176-2,amolina@gmail.com,Amparo Molina Muñoz,632196317,,false,false,2024-12-11 08:42:48,Vitis Encías Pasta 100 ml,Vitis,7.90,true
@@ -352,7 +352,7 @@ W000189-2,"patriciavazquez@hotmail.com ",Patricia Vázquez Santos,661495492,,fal
 W000189-3,patriciavazquez@hotmail.com,Patricia Vázquez Santos,661495492,,false,false,2024-12-17 22:53:37,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,false
 W000189-4," patriciavazquez@hotmail.com",Patricia Vázquez Santos,661495492,,false,false,2024-12-17 22:53:37,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,false
 W000189-5,patriciavazquez@hotmail.com,Patricia Vázquez Santos,661495492,,false,false,2024-12-17 22:53:37,Uriage Exfoliante Suave Facial 50 ml,Uriage,12.90,false
-W000190-1,mariacalvo87@hotmail.com,María Jesús Calvo,,1001633,false,false,2024-12-18 08:02:02,Vitis Encías Pasta 100 ml,Vitis,7.90,false
+W000190-1,mariacalvo87@hotmail.com,María Jesús Calvo,,,false,false,2024-12-18 08:02:02,Vitis Encías Pasta 100 ml,Vitis,7.90,false
 W000191-1,lucia.marin30@gmail.com,Lucía Marín Fernández,+34 654 046 593,,true,false,2024-12-18 21:33:54,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,false
 W000191-2,lucia.marin30@gmail.com,Lucía Marín Fernández,+34 654 046 593,,true,false,2024-12-18 21:33:54,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,14.25,false
 W000192-1,adiaz@gmail.com,Adriana Díaz Martínez,625 06 17 54,,false,true,2024-12-18 22:52:46,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,false
@@ -389,7 +389,7 @@ W000208-2,jesus.marin@yahoo.es,Jesús Marín Peña,+34 779 698 450,,false,false,
 W000208-3,Jesus.marin@yahoo.es,Jesús Marín Peña,+34 779 698 450,,false,true,2024-12-28 18:17:28,ISDIN Lambdapil Anticaída Cápsulas 60 uds,ISDIN,29.90,false
 W000209-1,sofia.munoz60@hotmail.com,Sofía Muñoz,617802896,,false,false,2024-12-28 20:06:53,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,false
 W000209-2,sofia.munoz60@hotmail.com,Sofía Muñoz,617802896,,false,false,2024-12-28 20:06:53,Vichy Dercos Champú Energizante 400 ml,Vichy,17.50,false
-W000210-1,mariacalvo87@hotmail.com,María Jesús Calvo,,1001633,false,true,2024-12-29 20:21:27,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,13.90,false
+W000210-1,mariacalvo87@hotmail.com,María Jesús Calvo,,,false,true,2024-12-29 20:21:27,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,13.90,false
 W000211-1,patriciamendez71@hotmail.com,Patricia Méndez Cano,798395074,,false,true,2024-12-30 14:28:51,Solgar Biotina 60 cápsulas,Solgar,15.90,true
 W000211-2,patriciamendez71@hotmail.com,Patricia Méndez Cano,798395074,,false,true,2024-12-30 14:28:51,Aquilea Magnesio + Potasio 28 comprimidos,Aquilea,9.90,true
 W000212-1,mercedes.ortegajimenez@hotmail.com,Mercedes Ortega,791919159,,true,false,2024-12-30 20:31:19,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,17.74,true
@@ -451,7 +451,7 @@ W000236-3,paula_castro@gmail.com,Paula Castro Gutiérrez,737 18 50 12,1001854,fa
 W000237-1,ainhoa.ortiz@gmail.com,Ainhoa Ortiz Herrera,0034686870990,,false,false,2025-01-13 00:32:56,Lacer Colutorio 500 ml,Lacer,8.50,false
 W000238-1,mario_ortiz@hotmail.com,Mario Ortiz Lozano,661747422,,false,false,2025-01-13 08:20:38,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,true
 W000239-1,paula_castro@gmail.com,Paula Castro Gutiérrez,(+34) 737185012,1001854,false,false,2025-01-13 20:04:31,Salvia Botanics Colágeno + Ácido Hialurónico 30 sobres,Salvia Botanics,17.90,true
-W000240-1,Mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2025-01-13 21:04:20,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,false
+W000240-1,Mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2025-01-13 21:04:20,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,false
 W000241-1,hugo.blanco51@icloud.com,Hugo Blanco Ruiz,,1002150,true,false,2025-01-14 22:31:37,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,false
 W000241-2,hugo.blanco51@icloud.com,Hugo Blanco Ruiz,,1002150,true,false,2025-01-14 22:31:37,Bioderma Hydrabio Gel-Crema 40 ml,Bioderma,19.90,false
 W000241-3,hugo.blanco51@icloud.com,Hugo Blanco Ruiz,,1002150,true,false,2025-01-14 22:31:37,Bioderma Atoderm Crema 500 ml,Bioderma,18.90,false
@@ -478,10 +478,10 @@ W000249-3,raquel.munoz95@outlook.es,Raquel Muñoz Navarro,760365349,,false,false
 W000250-1,bortega@hotmail.es,Beatriz Ortega Garrido,0034610847309,1002333,true,false,2025-01-18 22:55:22,Salvia Botanics Crema de Manos Reparadora 50 ml,Salvia Botanics,5.50,true
 W000250-2,bortega@hotmail.es,Beatriz Ortega Garrido,0034610847309,1002333,true,false,2025-01-18 22:55:22,ISDIN Woman Antiestrías 250 ml,ISDIN,27.90,true
 W000250-3,bortega@hotmail.es,Beatriz Ortega Garrido,0034610847309,1002333,true,false,2025-01-18 22:55:22,Neovital Colágeno Bioactivo 30 sobres,Neovital,26.90,true
-W000251-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2025-01-18 23:59:00,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,false
-W000251-2,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2025-01-18 23:59:00,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,false
-W000251-3,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2025-01-18 23:59:00,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,18.50,false
-W000251-4,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2025-01-18 23:59:00,Aquilea Magnesio + Potasio 28 comprimidos,Aquilea,9.90,false
+W000251-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2025-01-18 23:59:00,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,false
+W000251-2,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2025-01-18 23:59:00,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,false
+W000251-3,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2025-01-18 23:59:00,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,18.50,false
+W000251-4,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2025-01-18 23:59:00,Aquilea Magnesio + Potasio 28 comprimidos,Aquilea,9.90,false
 W000252-1,carmendominguez73@hotmail.com,Carmen Domínguez Serrano,0034655447471,,false,false,2025-01-19 18:17:36,La Roche-Posay Lipikar Syndet AP+ 400 ml,La Roche-Posay,17.90,true
 W000252-2,carmendominguez73@hotmail.com,Carmen Domínguez Serrano,0034655447471,,false,false,2025-01-19 18:17:36,Mustela Maternité Crema Antiestrías 150 ml,Mustela,23.31,true
 W000252-3,carmendominguez73@hotmail.com,Carmen Domínguez Serrano,0034655447471,,false,false,2025-01-19 18:17:36,La Roche-Posay Lipikar Syndet AP+ 400 ml,La Roche-Posay,17.90,true
@@ -511,7 +511,7 @@ W000264-2,alba.castillo@gmail.com,Alba Castillo Vázquez,666 43 54 55,,true,fals
 W000265-1,francisco.cabrera@gmail.com,FRANCISCO CABRERA SERRANO,,,true,false,2025-01-28 20:50:11,Klorane Champú a la Avena 400 ml,Klorane,11.90,true
 W000265-2,francisco.cabrera@gmail.com,FRANCISCO CABRERA SERRANO,,,true,false,2025-01-28 20:50:11,Mustela Crema Pañal 1 2 3 100 ml,Mustela,8.12,true
 W000265-3,francisco.cabrera@gmail.com,FRANCISCO CABRERA SERRANO,,,true,false,2025-01-28 20:50:11,Suavinex Chupete Silicona 6-18 m,Suavinex,5.79,true
-W000266-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2025-01-30 08:46:48,Vitis Encías Pasta 100 ml,Vitis,7.90,false
+W000266-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2025-01-30 08:46:48,Vitis Encías Pasta 100 ml,Vitis,7.90,false
 W000267-1," silvia.munoz@gmail.com",Silvia Muñoz Ortega,698 74 38 34,1003181,false,false,2025-01-30 12:28:02,Sensodyne Repair & Protect 75 ml,Sensodyne,6.50,true
 W000268-1,sofiagonzalez@hotmail.com,SOFÍA GONZÁLEZ RODRÍGUEZ,771549827,,false,false,2025-01-30 21:06:21,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,8.90,true
 W000268-2,sofiagonzalez@hotmail.com,SOFÍA GONZÁLEZ RODRÍGUEZ,771549827,,false,false,2025-01-30 21:06:21,Sesderma Azelac Ru Mascarilla Exfoliante 75 ml,Sesderma,24.90,true
@@ -565,8 +565,8 @@ W000292-2,rserrano@hotmail.com,Rosa Serrano Torres,,,false,false,2025-02-10 23:4
 W000293-1,alba.leon8@hotmail.com,Alba Leon Marin,735282997,,true,false,2025-02-12 08:50:14,Chicco Toallitas Delicadas 72 uds,Chicco,3.90,false
 W000294-1,claudia.penarodriguez@gmail.com,Claudia Peña Rodríguez,,,true,false,2025-02-12 16:33:25,Lazartigue Champú Clear 250 ml,Lazartigue,17.90,true
 W000295-1,manuelgallego91@hotmail.com,Manuel Gallego Navarro,681 53 73 37,,true,true,2025-02-12 22:00:37,Salvia Botanics Colágeno + Ácido Hialurónico 30 sobres,Salvia Botanics,17.90,false
-W000296-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2025-02-13 00:02:54,Salvia Botanics Colágeno + Ácido Hialurónico 30 sobres,Salvia Botanics,17.90,false
-W000296-2,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2025-02-13 00:02:54,Lacer Pasta Dental 125 ml,Lacer,6.90,false
+W000296-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2025-02-13 00:02:54,Salvia Botanics Colágeno + Ácido Hialurónico 30 sobres,Salvia Botanics,17.90,false
+W000296-2,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,,false,false,2025-02-13 00:02:54,Lacer Pasta Dental 125 ml,Lacer,6.90,false
 W000297-1,lmartinez@gmail.com,Lucía Martínez Pérez,753621888,,true,false,2025-02-15 12:05:43,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,true
 W000297-2,lmartinez@gmail.com,Lucía Martínez Pérez,753621888,,true,false,2025-02-15 12:05:43,La Roche-Posay Lipikar Baume AP+M 400 ml,La Roche-Posay,24.90,true
 W000298-1,amparo_romero@gmail.com,amparo romero,(+34) 633480730,,true,false,2025-02-16 22:12:55,Lazartigue Champú Clear 250 ml,Lazartigue,17.90,true
@@ -590,8 +590,8 @@ W000307-1,sofia.castilloortiz@gmail.com,Sofía  Castillo Ortiz,672795939,,false,
 W000308-1,soniacortes99@hotmail.com,Sonia Cortés Navarro,619 96 01 85,,true,false,2025-02-24 00:18:21,Neovital Colágeno Bioactivo 30 sobres,Neovital,26.90,true
 W000309-1," pruiz@hotmail.com",Paula Ruiz Castillo,,,false,false,2025-02-24 20:45:31,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,22.90,false
 W000309-2,pruiz@hotmail.com,Paula Ruiz Castillo,,,false,false,2025-02-24 20:45:31,Sensodyne Repair & Protect 75 ml,Sensodyne,6.50,false
-W000310-1,isabel.sanz@gmail.com,Isabel Sanz Alonso,753047453,1000222,true,false,2025-02-27 14:17:05,La Roche-Posay Toleriane Limpiador Cremoso 400 ml,La Roche-Posay,15.04,true
-W000310-2,isabel.sanz@gmail.com,Isabel Sanz Alonso,753047453,1000222,true,false,2025-02-27 14:17:05,Lacer Pasta Dental 125 ml,Lacer,6.90,true
+W000310-1,isabel.sanz@gmail.com,Isabel Sanz Alonso,753047453,,true,false,2025-02-27 14:17:05,La Roche-Posay Toleriane Limpiador Cremoso 400 ml,La Roche-Posay,15.04,true
+W000310-2,isabel.sanz@gmail.com,Isabel Sanz Alonso,753047453,,true,false,2025-02-27 14:17:05,Lacer Pasta Dental 125 ml,Lacer,6.90,true
 W000311-1,francisco.cabrera@gmail.com,Francisco Cabrera Serrano,,,true,false,2025-02-27 22:39:04,Mustela Hydra Bébé Leche Corporal 500 ml,Mustela,17.90,true
 W000312-1,monica.cruzlozano@hotmail.es,Mónica Cruz Lozano,0034640476614,,true,false,2025-03-01 20:53:08,Ducray Kelual DS Champú 100 ml,Ducray,15.90,false
 W000312-2,monica.cruzlozano@hotmail.es,Mónica Cruz Lozano,0034640476614,,true,false,2025-03-01 20:53:08,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,false
@@ -680,13 +680,13 @@ W000354-3,franciscohernandez@hotmail.es,Francisco Hernández Márquez,662-13-46-
 W000355-1,amparo_romero@gmail.com,Amparo Romero Díaz,633 48 07 30,,true,false,2025-03-29 21:45:49,ISDIN Isdinceutics Night Peel 30 ml,ISDIN,49.90,true
 W000355-2,"amparo_romero@gmail.com ",Amparo Romero Díaz,633 48 07 30,,true,false,2025-03-29 21:45:49,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,18.55,true
 W000356-1,victoria.leonnunez@gmail.com,Victoria León Núñez,656-59-09-96,,true,false,2025-03-31 12:14:57,Aquilea Magnesio + Potasio 28 comprimidos,Aquilea,9.90,false
-W000357-1,druiz@outlook.es,Diego Ruiz Ramos,651 90 22 66,1000025,false,false,2025-03-31 16:43:38,Heliocare Cápsulas Oral 60 uds,Heliocare,29.90,true
-W000357-2,druiz@outlook.es,Diego Ruiz Ramos,651 90 22 66,1000025,false,false,2025-03-31 16:43:38,Lacer Pasta Dental 125 ml,Lacer,6.90,true
+W000357-1,druiz@outlook.es,Diego Ruiz Ramos,651 90 22 66,,false,false,2025-03-31 16:43:38,Heliocare Cápsulas Oral 60 uds,Heliocare,29.90,true
+W000357-2,druiz@outlook.es,Diego Ruiz Ramos,651 90 22 66,,false,false,2025-03-31 16:43:38,Lacer Pasta Dental 125 ml,Lacer,6.90,true
 W000358-1,carlota.perezvidal@gmail.com,Carlota Pérez Vidal,,,false,false,2025-03-31 22:58:07,Lacer Pasta Dental 125 ml,Lacer,6.90,true
-W000359-1,david_herrera@gmail.com,David Herrera Rodríguez,616049846,1000674,false,false,2025-04-01 12:41:52,Bioderma Photoderm Spray SPF50+ 200 ml,Bioderma,22.90,true
-W000359-2,david_herrera@gmail.com,David Herrera Rodríguez,616049846,1000674,false,false,2025-04-01 12:41:52,Suavinex Biberón Zero Zero 270 ml,Suavinex,14.90,true
-W000359-3,david_herrera@gmail.com,David Herrera Rodríguez,616049846,1000674,false,false,2025-04-01 12:41:52,Aquilea Magnesio + Potasio 28 comprimidos,Aquilea,9.90,true
-W000359-4,david_herrera@gmail.com,David Herrera Rodríguez,616049846,1000674,false,false,2025-04-01 12:41:52,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,21.90,true
+W000359-1,david_herrera@gmail.com,David Herrera Rodríguez,616049846,,false,false,2025-04-01 12:41:52,Bioderma Photoderm Spray SPF50+ 200 ml,Bioderma,22.90,true
+W000359-2,david_herrera@gmail.com,David Herrera Rodríguez,616049846,,false,false,2025-04-01 12:41:52,Suavinex Biberón Zero Zero 270 ml,Suavinex,14.90,true
+W000359-3,david_herrera@gmail.com,David Herrera Rodríguez,616049846,,false,false,2025-04-01 12:41:52,Aquilea Magnesio + Potasio 28 comprimidos,Aquilea,9.90,true
+W000359-4,david_herrera@gmail.com,David Herrera Rodríguez,616049846,,false,false,2025-04-01 12:41:52,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,21.90,true
 W000360-1,amparo_romero@gmail.com,amparo romero díaz,633480730,,true,false,2025-04-03 14:12:14,Lazartigue Champú Clear 250 ml,Lazartigue,17.90,true
 W000360-2,amparo_romero@gmail.com,amparo romero díaz,633480730,,true,false,2025-04-03 14:12:14,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,22.90,true
 W000360-3,amparo_romero@gmail.com,amparo romero díaz,633480730,,true,false,2025-04-03 14:12:14,Chicco Toallitas Delicadas 72 uds,Chicco,3.90,true
@@ -719,8 +719,8 @@ W000372-1,natalianunez71@outlook.es,Natalia Núñez Rodríguez,,,false,false,202
 W000372-2,natalianunez71@outlook.es,Natalia Núñez Rodríguez,,,false,false,2025-04-08 23:40:25,Heliocare 360 Gel Oil-Free SPF50 50 ml,Heliocare,33.90,true
 W000372-3,natalianunez71@outlook.es,Natalia Núñez Rodríguez,,,false,false,2025-04-08 23:40:25,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,26.90,true
 W000372-4,natalianunez71@outlook.es,Natalia Núñez Rodríguez,,,false,false,2025-04-08 23:40:25,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,true
-W000373-1,rosa.martinezpena@hotmail.es,Rosa Martínez Peña,+34 614 479 555,1003244,true,false,2025-04-08 23:52:23,Salvia Botanics Crema Hidratante Ligera 50 ml,Salvia Botanics,12.90,true
-W000373-2,Rosa.martinezpena@hotmail.es,Rosa Martínez Peña,+34 614 479 555,1003244,true,false,2025-04-08 23:52:23,ISDIN Fotoprotector Pediatrics Transparent Spray SPF50 250 ml,ISDIN,27.90,true
+W000373-1,rosa.martinezpena@hotmail.es,Rosa Martínez Peña,+34 614 479 555,,true,false,2025-04-08 23:52:23,Salvia Botanics Crema Hidratante Ligera 50 ml,Salvia Botanics,12.90,true
+W000373-2,Rosa.martinezpena@hotmail.es,Rosa Martínez Peña,+34 614 479 555,,true,false,2025-04-08 23:52:23,ISDIN Fotoprotector Pediatrics Transparent Spray SPF50 250 ml,ISDIN,27.90,true
 W000374-1,carlota_alvarez@hotmail.com,Carlota Álvarez Álvarez,0034635191086,,false,false,2025-04-09 20:25:56,Avène Spray Solar SPF50+ 200 ml,Avène,26.90,false
 W000375-1,Nuria.garrido94@hotmail.es,Nuria Garrido,,,false,false,2025-04-10 21:13:03,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,13.90,true
 W000375-2,nuria.garrido94@hotmail.es,Nuria Garrido,,,false,false,2025-04-10 21:13:03,Salvia Botanics Colágeno + Ácido Hialurónico 30 sobres,Salvia Botanics,17.90,true
@@ -734,11 +734,11 @@ W000379-3,maria.garridogarcia@hotmail.com,María Garrido García,681213338,,fals
 W000380-1,blanca_cruz@hotmail.com,Blanca Cruz Méndez,696697195,1005657,false,false,2025-04-12 12:56:29,Vichy Dercos Champú Energizante 400 ml,Vichy,17.50,true
 W000380-2,BLANCA_CRUZ@HOTMAIL.COM,Blanca Cruz Méndez,696697195,1005657,false,false,2025-04-12 12:56:29,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,true
 W000380-3,blanca_cruz@hotmail.com,Blanca Cruz Méndez,696697195,1005657,false,false,2025-04-12 12:56:29,Lazartigue Champú Clear 250 ml,Lazartigue,14.86,true
-W000381-1,agarcia1@hotmail.com,Ángela García Ramírez,662-28-27-38,1005907,false,false,2025-04-12 22:28:43,Martiderm Platinum Photo-Age Ampollas 30 uds,Martiderm,41.90,false
+W000381-1,agarcia1@hotmail.com,Ángela García Ramírez,662-28-27-38,,false,false,2025-04-12 22:28:43,Martiderm Platinum Photo-Age Ampollas 30 uds,Martiderm,41.90,false
 W000382-1,marinacalvo@hotmail.com,Marina Calvo Prieto,+34 658 404 357,,false,false,2025-04-13 16:42:16,ISDIN Post-Solar After Sun Spray 200 ml,ISDIN,15.90,false
 W000383-1,isabelcano@outlook.es,Isabel Cano Rodríguez,,,false,false,2025-04-14 18:41:23,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,false
 W000383-2,isabelcano@outlook.es,Isabel Cano Rodríguez,,,false,false,2025-04-14 18:41:23,Lacer Colutorio 500 ml,Lacer,8.50,false
-W000384-1,sergio.lozano@gmail.com,Sergio Lozano Fernández,0034790816706,1000796,false,false,2025-04-14 22:03:07,La Roche-Posay Toleriane Limpiador Cremoso 400 ml,La Roche-Posay,17.90,true
+W000384-1,sergio.lozano@gmail.com,Sergio Lozano Fernández,0034790816706,,false,false,2025-04-14 22:03:07,La Roche-Posay Toleriane Limpiador Cremoso 400 ml,La Roche-Posay,17.90,true
 W000385-1,mariamartinez88@gmail.com,María José Martínez Ramos,679629878,,true,false,2025-04-14 23:20:22,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,8.90,true
 W000386-1," rosa.ruizramos@gmail.com",Rosa Ruiz,,1004766,false,true,2025-04-15 21:19:21,Lacer Colutorio 500 ml,Lacer,8.50,false
 W000387-1,ainhoacortes89@gmail.com,Ainhoa Cortés Lozano,654514428,,true,false,2025-04-16 00:34:42,Olistic for Men 28 viales,Olistic,39.90,false
@@ -795,8 +795,8 @@ W000407-2,PATRICIAVAZQUEZ@HOTMAIL.COM,Patricia Vázquez Santos,661495492,,false,
 W000407-3,patriciavazquez@hotmail.com,Patricia Vázquez Santos,661495492,,false,false,2025-04-24 23:32:33,ISDIN Fotoprotector Pediatrics Transparent Spray SPF50 250 ml,ISDIN,27.90,false
 W000408-1,nuria.cortesalonso@gmail.com,Nuria Cortés Alonso,,,false,false,2025-04-25 20:02:37,Bioderma Sébium H2O Agua Micelar 500 ml,Bioderma,14.95,true
 W000408-2,nuria.cortesalonso@gmail.com,Nuria Cortés Alonso,,,false,false,2025-04-25 20:02:37,Salvia Botanics Sérum Hialurónico 30 ml,Salvia Botanics,14.90,true
-W000409-1,begonagonzalez74@outlook.es,BEGOÑA GONZÁLEZ SUÁREZ,,1001075,true,false,2025-04-25 21:41:02,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,8.50,true
-W000409-2,"begonagonzalez74@outlook.es ",BEGOÑA GONZÁLEZ SUÁREZ,,1001075,true,false,2025-04-25 21:41:02,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,true
+W000409-1,begonagonzalez74@outlook.es,BEGOÑA GONZÁLEZ SUÁREZ,,,true,false,2025-04-25 21:41:02,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,8.50,true
+W000409-2,"begonagonzalez74@outlook.es ",BEGOÑA GONZÁLEZ SUÁREZ,,,true,false,2025-04-25 21:41:02,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,true
 W000410-1,noelia.alonsotorres@yahoo.es,Noelia Alonso Torres,612522277,,false,false,2025-04-26 12:25:04,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,8.90,false
 W000410-2,noelia.alonsotorres@yahoo.es,Noelia Alonso Torres,612522277,,false,false,2025-04-26 12:25:04,Avène Pediatril Cold Cream 100 ml,Avène,14.50,false
 W000411-1,mariacalvo87@hotmail.com,maría jesús calvo jiménez,,1001633,false,false,2025-04-26 16:19:36,"Arkopharma Melatonina 1,95 mg 30 comprimidos",Arkopharma,8.90,false
@@ -805,8 +805,8 @@ W000412-1,raquelhernandez80@gmail.com,RAQUEL HERNÁNDEZ SANTOS,681045437,,true,f
 W000412-2,raquelhernandez80@gmail.com,RAQUEL HERNÁNDEZ SANTOS,681045437,,true,false,2025-04-26 18:57:57,Eucerin Hyaluron-Filler Crema de Día 50 ml,Eucerin,34.90,true
 W000412-3,raquelhernandez80@gmail.com,RAQUEL HERNÁNDEZ SANTOS,681045437,,true,false,2025-04-26 18:57:57,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,10.90,true
 W000412-4,raquelhernandez80@gmail.com,RAQUEL HERNÁNDEZ SANTOS,681045437,,true,false,2025-04-26 18:57:57,Neutrogena Hydro Boost Gel de Agua 50 ml,Neutrogena,15.50,true
-W000413-1,isabel.sanz@gmail.com,Isabel Sanz Alonso,753 04 74 53,1000222,true,false,2025-04-26 22:12:00,Lacer Colutorio 500 ml,Lacer,8.50,true
-W000413-2,isabel.sanz@gmail.com,Isabel Sanz Alonso,753 04 74 53,1000222,true,false,2025-04-26 22:12:00,Vitis Encías Pasta 100 ml,Vitis,6.08,true
+W000413-1,isabel.sanz@gmail.com,Isabel Sanz Alonso,753 04 74 53,,true,false,2025-04-26 22:12:00,Lacer Colutorio 500 ml,Lacer,8.50,true
+W000413-2,isabel.sanz@gmail.com,Isabel Sanz Alonso,753 04 74 53,,true,false,2025-04-26 22:12:00,Vitis Encías Pasta 100 ml,Vitis,6.08,true
 W000414-1,patriciavazquez@hotmail.com,Patricia Vázquez Santos,661495492,,false,false,2025-04-27 12:56:36,Uriage Exfoliante Suave Facial 50 ml,Uriage,12.90,false
 W000415-1,NURIAIGLESIAS@GMAIL.COM,Nuria Iglesias Lopez,624174123,,true,false,2025-04-27 14:31:20,ISDIN Fotoprotector Pediatrics Transparent Spray SPF50 250 ml,ISDIN,27.90,false
 W000415-2,nuriaiglesias@gmail.com,Nuria Iglesias Lopez,624174123,,true,false,2025-04-27 14:31:20,Suavinex Biberón Zero Zero 270 ml,Suavinex,12.67,false
@@ -918,7 +918,7 @@ W000462-4,mario_ortiz@hotmail.com,Mario Ortiz Lozano,661747422,,false,false,2025
 W000462-5,mario_ortiz@hotmail.com,Mario Ortiz Lozano,661747422,,false,false,2025-05-15 14:46:37,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,17.52,true
 W000463-1,ainhoamoreno84@gmail.com,Ainhoa Moreno Navarro,717 13 67 77,,false,false,2025-05-15 20:27:05,Salvia Botanics Sérum Hialurónico 30 ml,Salvia Botanics,14.90,true
 W000463-2,ainhoamoreno84@gmail.com,Ainhoa Moreno Navarro,717 13 67 77,,false,false,2025-05-15 20:27:05,Bioderma Atoderm Crema 500 ml,Bioderma,16.25,true
-W000464-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-05-17 16:41:47,Nuxe Huile Prodigieuse 100 ml,Nuxe,28.62,true
+W000464-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-05-17 16:41:47,Nuxe Huile Prodigieuse 100 ml,Nuxe,28.62,true
 W000465-1,patriciaromero82@icloud.com,Patricia Romero Molina,,,false,true,2025-05-17 18:31:51,Bioderma Hydrabio Gel-Crema 40 ml,Bioderma,19.90,true
 W000466-1,begonaortiz@gmail.com,Begoña Ortiz,0034677610791,,true,false,2025-05-18 16:28:30,Heliocare 360 Water Gel SPF50 50 ml,Heliocare,33.90,true
 W000466-2,begonaortiz@gmail.com,Begoña Ortiz,0034677610791,,true,false,2025-05-18 16:28:30,Eucerin Sun Fluido Oil Control SPF50+ 50 ml,Eucerin,21.90,true
@@ -964,7 +964,7 @@ W000482-3,franciscohernandez@hotmail.es,Francisco Hernández Márquez,662134625,
 W000483-1,ainhoa.lopeziglesias@gmail.com,Ainhoa López Iglesias,0034656373595,,false,false,2025-05-25 22:48:09,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,false
 W000484-1,lorena.fernandez@gmail.com,Lorena Fernández Vidal,(+34) 662751116,,true,false,2025-05-26 20:53:13,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,19.69,false
 W000484-2,lorena.fernandez@gmail.com,Lorena Fernández Vidal,(+34) 662751116,,true,false,2025-05-26 20:53:13,Heliocare 360 Gel Oil-Free SPF50 50 ml,Heliocare,33.90,false
-W000485-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-05-26 21:35:16,ISDIN Fotoprotector Fusion Water SPF50 50 ml,ISDIN,24.90,true
+W000485-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-05-26 21:35:16,ISDIN Fotoprotector Fusion Water SPF50 50 ml,ISDIN,24.90,true
 W000486-1,ccortes@outlook.es,Cristina Cortés Ortiz,,,false,false,2025-05-26 22:49:13,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,true
 W000486-2,ccortes@outlook.es,Cristina Cortés Ortiz,,,false,false,2025-05-26 22:49:13,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,true
 W000486-3,ccortes@outlook.es,Cristina Cortés Ortiz,,,false,false,2025-05-26 22:49:13,ISDIN Fotoprotector Fusion Water SPF50 50 ml,ISDIN,24.90,true
@@ -1069,12 +1069,12 @@ W000540-1,silvia.medina24@gmail.com,Silvia Medina Blanco,748 05 43 27,,false,fal
 W000540-2,silvia.medina24@gmail.com,Silvia Medina Blanco,748 05 43 27,,false,false,2025-06-17 20:49:23,Avène Exfoliante Corporal 200 ml,Avène,13.90,false
 W000541-1,lmartinez@gmail.com,Lucía Martínez Pérez,753621888,,true,false,2025-06-17 22:02:50,Neutrogena Crema de Manos Concentrada 50 ml,Neutrogena,5.90,true
 W000541-2,lmartinez@gmail.com,Lucía Martínez Pérez,753621888,,true,false,2025-06-17 22:02:50,Heliocare 360 Color Gel Oil-Free Beige 50 ml,Heliocare,26.52,true
-W000542-1,begonagonzalez74@outlook.es,Begoña González,,1001075,true,false,2025-06-17 22:33:37,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,8.50,true
-W000542-2,begonagonzalez74@outlook.es,Begoña González,,1001075,true,true,2025-06-17 22:33:37,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,23.90,true
-W000542-3,begonagonzalez74@outlook.es,Begoña González,,1001075,true,false,2025-06-17 22:33:37,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,true
+W000542-1,begonagonzalez74@outlook.es,Begoña González,,,true,false,2025-06-17 22:33:37,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,8.50,true
+W000542-2,begonagonzalez74@outlook.es,Begoña González,,,true,true,2025-06-17 22:33:37,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,23.90,true
+W000542-3,begonagonzalez74@outlook.es,Begoña González,,,true,false,2025-06-17 22:33:37,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,true
 W000543-1,noelia.fernandez78@gmail.com,Noelia Fernández Prieto,643950504,,true,false,2025-06-17 23:11:39,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,26.90,true
 W000543-2,noelia.fernandez78@gmail.com,Noelia Fernández Prieto,643950504,,true,false,2025-06-17 23:11:39,Avène Pediatril Cold Cream 100 ml,Avène,14.50,true
-W000544-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-06-18 18:17:26,Vichy Normaderm Exfoliante 125 ml,Vichy,14.50,true
+W000544-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-06-18 18:17:26,Vichy Normaderm Exfoliante 125 ml,Vichy,14.50,true
 W000545-1,lorena.serranomarin@hotmail.es,Lorena Serrano Marín,618065031,,false,false,2025-06-19 22:04:26,Uriage Bariéderm Cica-Crema 40 ml,Uriage,11.90,false
 W000545-2,lorena.serranomarin@hotmail.es,Lorena Serrano Marín,618065031,,false,false,2025-06-19 22:04:26,ISDIN Post-Solar After Sun Spray 200 ml,ISDIN,13.52,false
 W000545-3,lorena.serranomarin@hotmail.es,Lorena Serrano Marín,618065031,,false,false,2025-06-19 22:04:26,Salvia Botanics Sérum Hialurónico 30 ml,Salvia Botanics,14.90,false
@@ -1109,7 +1109,7 @@ W000558-1,claudia.lozano23@gmail.com,Claudia Lozano Torres,,,false,false,2025-06
 W000558-2,claudia.lozano23@gmail.com,Claudia Lozano Torres,,,false,false,2025-06-24 20:47:58,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,true
 W000559-1,franciscohernandez@hotmail.es,Francisco Hernández Márquez,662134625,,false,false,2025-06-25 14:46:33,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,false
 W000559-2,franciscohernandez@hotmail.es,Francisco Hernández Márquez,662134625,,false,false,2025-06-25 14:46:33,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,false
-W000560-1,begonagonzalez74@outlook.es,Begoña González,,1001075,true,false,2025-06-25 20:14:30,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,23.90,true
+W000560-1,begonagonzalez74@outlook.es,Begoña González,,,true,false,2025-06-25 20:14:30,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,23.90,true
 W000561-1,maria.garridogarcia@hotmail.com,María Garrido García,681213338,,false,false,2025-06-27 22:07:37,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,true
 W000561-2,maria.garridogarcia@hotmail.com,María Garrido García,681213338,,false,false,2025-06-27 22:07:37,ISDIN Post-Solar After Sun Spray 200 ml,ISDIN,15.90,true
 W000562-1,raquel.ortegaalvarez@gmail.com,Raquel Ortega Álvarez,,,false,false,2025-06-27 22:15:57,Gum Cepillo Interdental 8 uds,Gum,7.50,true
@@ -1204,8 +1204,8 @@ W000605-1,victor.moralesromero@outlook.es,Víctor Morales Romero,0034641663613,,
 W000605-2,victor.moralesromero@outlook.es,Víctor Morales Romero,0034641663613,,false,false,2025-07-12 22:41:49,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,10.90,true
 W000606-1,"lucia.alonsoblanco@hotmail.es ",Lucía Alonso Blanco,672 84 39 95,1005631,true,false,2025-07-12 22:58:39,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,18.50,true
 W000606-2,lucia.alonsoblanco@hotmail.es,Lucía Alonso Blanco,672 84 39 95,1005631,true,false,2025-07-12 22:58:39,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,true
-W000607-1,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,1001094,true,false,2025-07-14 12:22:07,Olistic for Men 28 viales,Olistic,39.90,false
-W000607-2,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,1001094,true,false,2025-07-14 12:22:07,La Roche-Posay Anthelios UVmune 400 Fluido SPF50+ 50 ml,La Roche-Posay,23.90,false
+W000607-1,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,,true,false,2025-07-14 12:22:07,Olistic for Men 28 viales,Olistic,39.90,false
+W000607-2,raquel.pena@hotmail.es,Raquel Peña Núñez,637228642,,true,false,2025-07-14 12:22:07,La Roche-Posay Anthelios UVmune 400 Fluido SPF50+ 50 ml,La Roche-Posay,23.90,false
 W000608-1,carmendominguez73@hotmail.com,carmen domínguez serrano,655 44 74 71,,false,false,2025-07-14 12:35:15,ISDIN Post-Solar After Sun Spray 200 ml,ISDIN,15.90,true
 W000609-1,daniel.vidal50@gmail.com,Daniel Vidal Guerrero,671496165,,true,false,2025-07-14 16:37:55,ISDIN Baby Naturals Pasta Pañal 100 ml,ISDIN,8.90,false
 W000610-1,mariacortes81@gmail.com,María Cortés Sánchez,(+34) 687214586,,false,false,2025-07-14 21:36:34,ISDIN Fotoprotector Pediatrics Transparent Spray SPF50 250 ml,ISDIN,27.90,true
@@ -1240,7 +1240,7 @@ W000628-1,ana.guerrero69@gmail.com,Ana Belén Guerrero Márquez,656 27 52 69,,tr
 W000629-1,carmen.martinezgallego@gmail.com,Carmen Martínez Gallego,678556789,,false,true,2025-07-20 10:07:29,Neovital Colágeno Bioactivo 30 sobres,Neovital,26.90,true
 W000629-2,carmen.martinezgallego@gmail.com,Carmen Martínez Gallego,678556789,,false,false,2025-07-20 10:07:29,Vichy Pureté Thermale Agua Micelar 400 ml,Vichy,10.13,true
 W000630-1,natalianunez71@outlook.es,Natalia Núñez Rodríguez,,,false,false,2025-07-20 14:30:23,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,26.90,true
-W000631-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-07-20 16:41:57,Uriage Bébé 1ª Agua Limpiadora 500 ml,Uriage,13.90,true
+W000631-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-07-20 16:41:57,Uriage Bébé 1ª Agua Limpiadora 500 ml,Uriage,13.90,true
 W000632-1,lourdes.perez@gmail.com,Lourdes Pérez Suárez,680161039,,false,false,2025-07-20 20:53:59,Salvia Botanics Crema de Manos Reparadora 50 ml,Salvia Botanics,5.50,true
 W000633-1,claudia_fernandez@gmail.com,Claudia Fernández Ruiz,,,false,false,2025-07-20 23:10:41,Vitis Encías Pasta 100 ml,Vitis,7.90,false
 W000634-1,raquelortiz80@gmail.com,Raquel Ortiz Cortés,,,false,false,2025-07-21 21:28:56,ISDIN Fotoprotector Fusion Water SPF50 50 ml,ISDIN,24.90,true
@@ -1338,10 +1338,10 @@ W000679-1,ainhoa.ortiz@gmail.com,Ainhoa Ortiz Herrera,686 87 09 90,,false,false,
 W000680-1,soniaortega75@gmail.com,Sonia Ortega León,646 95 80 02,,false,false,2025-08-07 23:55:57,ISDIN Fotoprotector Fusion Water SPF50 50 ml,ISDIN,24.90,false
 W000680-2," soniaortega75@gmail.com",Sonia Ortega León,646 95 80 02,,false,false,2025-08-07 23:55:57,Vichy Normaderm Exfoliante 125 ml,Vichy,14.50,false
 W000680-3,soniaortega75@gmail.com,Sonia Ortega León,646 95 80 02,,false,false,2025-08-07 23:55:57,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,18.90,false
-W000681-1,sonianunez76@icloud.com,Sonia Núñez Ortiz,729985837,1006059,false,false,2025-08-08 12:01:19,Heliocare 360 Color Gel Oil-Free Beige 50 ml,Heliocare,34.90,true
-W000681-2,sonianunez76@icloud.com,Sonia Núñez Ortiz,729985837,1006059,false,false,2025-08-08 12:01:19,ISDIN Post-Solar After Sun Spray 200 ml,ISDIN,15.90,true
-W000682-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-08-08 20:08:41,Nuxe Huile Prodigieuse 100 ml,Nuxe,32.90,true
-W000682-2,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-08-08 20:08:41,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,true
+W000681-1,sonianunez76@icloud.com,Sonia Núñez Ortiz,729985837,,false,false,2025-08-08 12:01:19,Heliocare 360 Color Gel Oil-Free Beige 50 ml,Heliocare,34.90,true
+W000681-2,sonianunez76@icloud.com,Sonia Núñez Ortiz,729985837,,false,false,2025-08-08 12:01:19,ISDIN Post-Solar After Sun Spray 200 ml,ISDIN,15.90,true
+W000682-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-08-08 20:08:41,Nuxe Huile Prodigieuse 100 ml,Nuxe,32.90,true
+W000682-2,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-08-08 20:08:41,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,true
 W000683-1,marina.leon68@gmail.com,Marina León Santos,+34 689 510 159,,false,false,2025-08-08 21:02:37,Heliocare Cápsulas Oral 60 uds,Heliocare,29.90,true
 W000683-2,marina.leon68@gmail.com,Marina León Santos,+34 689 510 159,,false,false,2025-08-08 21:02:37,Vichy Minéral 89 Booster 50 ml,Vichy,29.90,true
 W000684-1,lmartinez@gmail.com,Lucía Martínez,+34 753 621 888,,true,false,2025-08-09 00:15:22,Heliocare 360 Water Gel SPF50 50 ml,Heliocare,33.90,true
@@ -1391,10 +1391,10 @@ W000705-1,nuria.garrido94@hotmail.es,Nuria Garrido Ruiz,,,false,false,2025-08-18
 W000705-2,nuria.garrido94@hotmail.es,Nuria Garrido Ruiz,,,false,false,2025-08-18 21:21:55,Solgar Biotina 60 cápsulas,Solgar,15.90,true
 W000706-1,nataliaramos@yahoo.es,Natalia Ramos Muñoz,+34 698 098 530,,true,false,2025-08-19 00:55:04,Uriage Agua Micelar Piel Sensible 500 ml,Uriage,12.90,true
 W000706-2,nataliaramos@yahoo.es,Natalia Ramos Muñoz,+34 698 098 530,,true,false,2025-08-19 00:55:04,Avène Contorno de Ojos Calmante 10 ml,Avène,18.90,true
-W000707-1,Begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-08-20 00:30:36,Vichy Dercos Champú Energizante 400 ml,Vichy,17.50,true
-W000707-2,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-08-20 00:30:36,Pilexil Champú Anticaída 300 ml,Pilexil,10.90,true
-W000707-3,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-08-20 00:30:36,Avène Spray Solar SPF50+ 200 ml,Avène,26.90,true
-W000707-4,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,true,2025-08-20 00:30:36,Heliocare Cápsulas Oral 60 uds,Heliocare,29.90,true
+W000707-1,Begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-08-20 00:30:36,Vichy Dercos Champú Energizante 400 ml,Vichy,17.50,true
+W000707-2,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-08-20 00:30:36,Pilexil Champú Anticaída 300 ml,Pilexil,10.90,true
+W000707-3,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-08-20 00:30:36,Avène Spray Solar SPF50+ 200 ml,Avène,26.90,true
+W000707-4,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,true,2025-08-20 00:30:36,Heliocare Cápsulas Oral 60 uds,Heliocare,29.90,true
 W000708-1,rubeniglesias@gmail.com,Rubén Iglesias Vázquez,,,false,false,2025-08-20 20:54:25,Vichy Dercos Champú Energizante 400 ml,Vichy,17.50,false
 W000709-1,evacabrera88@gmail.com,Eva Cabrera Serrano,(+34) 636613382,,false,false,2025-08-21 08:10:50,ISDIN Fotoprotector Pediatrics Transparent Spray SPF50 250 ml,ISDIN,27.90,false
 W000709-2,evacabrera88@gmail.com,Eva Cabrera Serrano,(+34) 636613382,,false,false,2025-08-21 08:10:50,Avène Spray Solar SPF50+ 200 ml,Avène,26.90,false
@@ -1419,13 +1419,13 @@ W000718-1,teresa_ramirez@gmail.com,Teresa Ramírez Núñez,+34 789 649 727,10006
 W000718-2,teresa_ramirez@gmail.com,Teresa Ramírez Núñez,+34 789 649 727,1000699,false,false,2025-08-25 20:03:34,Heliocare 360 Color Gel Oil-Free Beige 50 ml,Heliocare,29.32,true
 W000718-3,teresa_ramirez@gmail.com,Teresa Ramírez Núñez,+34 789 649 727,1000699,false,false,2025-08-25 20:03:34,ISDIN Fotoprotector Pediatrics Transparent Spray SPF50 250 ml,ISDIN,27.90,true
 W000719-1,JAVIERSUAREZ88@TELEFONICA.NET,Javier Suárez Prieto,,,true,false,2025-08-26 14:33:32,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,10.84,false
-W000720-1,sara.suarez29@icloud.com,Sara Suárez Álvarez,,1000993,false,false,2025-08-26 14:36:44,Aquilea Magnesio + Potasio 28 comprimidos,Aquilea,9.90,true
-W000720-2,sara.suarez29@icloud.com,Sara Suárez Álvarez,,1000993,false,false,2025-08-26 14:36:44,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,26.90,true
+W000720-1,sara.suarez29@icloud.com,Sara Suárez Álvarez,,,false,false,2025-08-26 14:36:44,Aquilea Magnesio + Potasio 28 comprimidos,Aquilea,9.90,true
+W000720-2,sara.suarez29@icloud.com,Sara Suárez Álvarez,,,false,false,2025-08-26 14:36:44,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,26.90,true
 W000721-1,veronicamedina89@hotmail.es,Verónica Medina Moreno,760575825,1002700,true,false,2025-08-26 22:56:31,Uriage Bariésun Spray SPF50+ 200 ml,Uriage,21.90,true
 W000721-2,veronicamedina89@hotmail.es,Verónica Medina Moreno,760575825,1002700,true,false,2025-08-26 22:56:31,Eucerin Sun Fluido Oil Control SPF50+ 50 ml,Eucerin,18.40,true
 W000722-1,angelalopez86@outlook.es,Ángela López Marín,643623593,,false,false,2025-08-27 14:03:50,Eucerin Urea Repair Plus Loción 10% 400 ml,Eucerin,19.90,true
 W000722-2,angelalopez86@outlook.es,Ángela López Marín,643623593,,false,false,2025-08-27 14:03:50,CeraVe Crema Hidratante Corporal 454 g,CeraVe,17.90,true
-W000723-1,"begonagonzalez74@outlook.es ",Begoña González Suárez,,1001075,true,false,2025-08-28 12:47:26,Heliocare 360 Color Gel Oil-Free Beige 50 ml,Heliocare,34.90,true
+W000723-1,"begonagonzalez74@outlook.es ",Begoña González Suárez,,,true,false,2025-08-28 12:47:26,Heliocare 360 Color Gel Oil-Free Beige 50 ml,Heliocare,34.90,true
 W000724-1,silvia_cano@gmail.com,Silvia Cano León,751 73 65 06,1004657,false,false,2025-08-28 14:18:18,Uriage Bariésun Spray SPF50+ 200 ml,Uriage,21.90,true
 W000725-1,marioortega71@outlook.es,Mario Ortega Serrano,699 63 38 67,,false,false,2025-08-28 20:36:06,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,true
 W000726-1,ainhoa.sanchezgomez@gmail.com,Ainhoa Sánchez Gómez,647 25 43 10,1004430,false,false,2025-08-28 20:56:23,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,21.52,true
@@ -1438,10 +1438,10 @@ W000729-1,adriana.prieto1@hotmail.com,Adriana Prieto Muñoz,+34 670 962 484,,tru
 W000730-1,lorenalozano70@hotmail.com,Lorena Lozano Méndez,636169098,,true,false,2025-08-28 23:32:31,Mustela Hydra Bébé Leche Corporal 500 ml,Mustela,17.90,false
 W000730-2,lorenalozano70@hotmail.com,Lorena Lozano Méndez,636169098,,true,false,2025-08-28 23:32:31,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,10.90,false
 W000730-3,lorenalozano70@hotmail.com,Lorena Lozano Méndez,636169098,,true,false,2025-08-28 23:32:31,Eucerin Sun Fluido Oil Control SPF50+ 50 ml,Eucerin,21.90,false
-W000731-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-08-29 18:48:00,Ducray Anaphase+ Champú 400 ml,Ducray,16.52,true
-W000731-2,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-08-29 18:48:00,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,true
-W000731-3,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-08-29 18:48:00,Sensodyne Repair & Protect 75 ml,Sensodyne,4.88,true
-W000731-4,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-08-29 18:48:00,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,true
+W000731-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-08-29 18:48:00,Ducray Anaphase+ Champú 400 ml,Ducray,16.52,true
+W000731-2,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-08-29 18:48:00,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,true
+W000731-3,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-08-29 18:48:00,Sensodyne Repair & Protect 75 ml,Sensodyne,4.88,true
+W000731-4,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-08-29 18:48:00,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,true
 W000732-1,hugoortiz90@hotmail.com,Hugo Ortiz Gallego,0034664612361,,true,false,2025-08-29 22:23:53,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,true
 W000733-1,raquelortiz80@gmail.com,Raquel Ortiz Cortés,,,false,false,2025-08-30 18:41:52,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,11.95,true
 W000734-1,ana.guerreromarquez@gmail.com,ana belén guerrero márquez,656-27-52-69,,true,false,2025-08-30 20:59:16,Vitis Encías Pasta 100 ml,Vitis,7.90,true
@@ -1461,7 +1461,7 @@ W000741-1,"julia.morales@gmail.com ",Julia Morales Calvo,,,false,false,2025-09-0
 W000741-2,julia.morales@gmail.com,Julia Morales Calvo,,,false,false,2025-09-03 14:45:46,Phyto Phytophanère Cápsulas 120 uds,Phyto,25.90,false
 W000742-1,carlota.perezvidal@gmail.com,Carlota Pérez Vidal,,,false,false,2025-09-03 20:05:27,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,18.90,true
 W000742-2,carlota.perezvidal@gmail.com,Carlota Pérez Vidal,,,false,false,2025-09-03 20:05:27,Olistic for Men 28 viales,Olistic,39.90,true
-W000743-1,begonagonzalez74@outlook.es,BEGONA GONZALEZ,,1001075,true,false,2025-09-04 18:18:17,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,true
+W000743-1,begonagonzalez74@outlook.es,BEGONA GONZALEZ,,,true,false,2025-09-04 18:18:17,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,true
 W000744-1,raquelhernandez80@gmail.com,Raquel Hernández Santos,681045437,,true,false,2025-09-04 20:58:09,Bioderma Photoderm Spray SPF50+ 200 ml,Bioderma,22.90,true
 W000745-1,carlotamartin75@hotmail.com,Carlota Martín Vázquez,689110850,,false,false,2025-09-05 10:39:43,Mustela Maternité Crema Antiestrías 150 ml,Mustela,25.90,true
 W000746-1,raquelortiz80@gmail.com,RAQUEL ORTIZ CORTÉS,,,false,false,2025-09-05 12:10:03,Lacer Colutorio 500 ml,Lacer,8.50,true
@@ -1511,7 +1511,7 @@ W000768-2,mserrano@hotmail.com,Miguel Serrano,654914161,1003589,false,false,2025
 W000769-1,lucia.marin30@gmail.com,Lucia  Marin Fernandez,(+34) 654046593,,true,false,2025-09-16 00:06:55,Avène Gel Exfoliante Suave 75 ml,Avène,14.90,false
 W000770-1,carmennavarro@gmail.com,Carmen Navarro Guerrero,615990551,,true,false,2025-09-16 12:04:39,Uriage Agua Micelar Piel Sensible 500 ml,Uriage,12.90,true
 W000771-1,sofiafernandez84@hotmail.com,Sofía Fernández Pérez,764439203,,false,false,2025-09-16 22:16:24,ISDIN Fotoprotector Fusion Water SPF50 50 ml,ISDIN,24.90,true
-W000772-1,begonagonzalez74@outlook.es,BEGONA GONZALEZ SUAREZ,,1001075,true,false,2025-09-17 12:04:23,Suavinex Chupete Silicona 6-18 m,Suavinex,6.50,true
+W000772-1,begonagonzalez74@outlook.es,BEGONA GONZALEZ SUAREZ,,,true,false,2025-09-17 12:04:23,Suavinex Chupete Silicona 6-18 m,Suavinex,6.50,true
 W000773-1,manuelgallego91@hotmail.com,Manuel Gallego Navarro,681537337,,true,false,2025-09-17 14:50:01,Avène Gel Exfoliante Suave 75 ml,Avène,14.90,false
 W000773-2,manuelgallego91@hotmail.com,Manuel Gallego Navarro,681537337,,true,false,2025-09-17 14:50:01,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,false
 W000773-3,Manuelgallego91@hotmail.com,Manuel Gallego Navarro,681537337,,true,false,2025-09-17 14:50:01,Uriage Exfoliante Suave Facial 50 ml,Uriage,12.90,false
@@ -1562,7 +1562,7 @@ W000796-2,sergio.martin72@hotmail.es,Sergio Martín Santos,,,false,false,2025-09
 W000797-1," franciscohernandez@hotmail.es",Francisco Hernández Márquez,662 13 46 25,,false,true,2025-09-25 08:50:31,Salvia Botanics Crema Hidratante Ligera 50 ml,Salvia Botanics,12.90,false
 W000798-1,raquelortiz80@gmail.com,Raquel Ortiz,,,false,false,2025-09-25 10:20:45,Sensodyne Repair & Protect 75 ml,Sensodyne,6.50,true
 W000798-2,raquelortiz80@gmail.com,Raquel Ortiz,,,false,false,2025-09-25 10:20:45,Vitis Encías Pasta 100 ml,Vitis,7.90,true
-W000799-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-09-25 23:51:26,Avène Gel Exfoliante Suave 75 ml,Avène,14.90,true
+W000799-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-09-25 23:51:26,Avène Gel Exfoliante Suave 75 ml,Avène,14.90,true
 W000800-1,nataliaramos@yahoo.es,Natalia Ramos Muñoz,698098530,,true,false,2025-09-29 20:16:49,Salvia Botanics Aceite Corporal Seco 100 ml,Salvia Botanics,11.90,true
 W000801-1,evacabrera88@gmail.com,Eva Cabrera Serrano,0034636613382,,false,false,2025-09-29 21:58:27,ISDIN Fotoprotector Pediatrics Transparent Spray SPF50 250 ml,ISDIN,27.90,false
 W000802-1,mario_ortiz@hotmail.com,Mario Ortiz Lozano,661 74 74 22,,false,false,2025-09-29 23:32:33,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,18.90,true
@@ -1593,7 +1593,7 @@ W000817-1,ruben.cabrera@gmail.com,Rubén Cabrera Cabrera,616657878,,false,false,
 W000817-2,ruben.cabrera@gmail.com,Rubén Cabrera Cabrera,616657878,,false,false,2025-10-05 14:22:23,"Arkopharma Melatonina 1,95 mg 30 comprimidos",Arkopharma,8.90,false
 W000817-3,ruben.cabrera@gmail.com,Rubén Cabrera Cabrera,616657878,,false,false,2025-10-05 14:22:23,Neutrogena Crema de Manos Concentrada 50 ml,Neutrogena,5.90,false
 W000818-1,beatriz.suarezdominguez@gmail.com,Beatriz Suarez Dominguez,651798215,,true,false,2025-10-05 23:11:23,La Roche-Posay Effaclar Gel Limpiador 400 ml,La Roche-Posay,16.50,true
-W000819-1,rosa.martinezpena@hotmail.es,Rosa Martínez Peña,614479555,1003244,true,false,2025-10-06 14:55:45,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,13.90,true
+W000819-1,rosa.martinezpena@hotmail.es,Rosa Martínez Peña,614479555,,true,false,2025-10-06 14:55:45,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,13.90,true
 W000820-1,luis.marquez@hotmail.com,Luis Márquez Núñez,(+34) 733714060,,false,false,2025-10-06 18:53:19,Mustela Crema Pañal 1 2 3 100 ml,Mustela,9.90,true
 W000820-2,luis.marquez@hotmail.com,Luis Márquez Núñez,(+34) 733714060,,false,false,2025-10-06 18:53:19,Uriage Bébé 1ª Agua Limpiadora 500 ml,Uriage,13.90,true
 W000821-1,julia.nunez34@gmail.com,Julia Núñez Delgado,624025491,1000282,false,false,2025-10-07 20:39:40,"Arkopharma Melatonina 1,95 mg 30 comprimidos",Arkopharma,8.90,false
@@ -1630,9 +1630,9 @@ W000837-1,amparo_romero@gmail.com,Amparo Romero Díaz,0034633480730,,true,false,
 W000838-1,lmartinez@gmail.com,Lucía  Martínez Pérez,(+34) 753621888,,true,false,2025-10-13 23:08:30,Bioderma Atoderm Crema 500 ml,Bioderma,18.90,true
 W000839-1,adrianmedina85@hotmail.com,Adrián Medina Calvo,+34 653 239 030,,false,false,2025-10-14 10:23:58,ISDIN Fotoprotector Pediatrics Transparent Spray SPF50 250 ml,ISDIN,27.90,false
 W000839-2,adrianmedina85@hotmail.com,Adrián Medina Calvo,+34 653 239 030,,false,false,2025-10-14 10:23:58,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,23.90,false
-W000840-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-10-14 10:26:51,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,true
-W000840-2,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-10-14 10:26:51,Solgar Biotina 60 cápsulas,Solgar,12.88,true
-W000840-3,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-10-14 10:26:51,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,15.90,true
+W000840-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-10-14 10:26:51,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,true
+W000840-2,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-10-14 10:26:51,Solgar Biotina 60 cápsulas,Solgar,12.88,true
+W000840-3,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-10-14 10:26:51,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,15.90,true
 W000841-1,carmendominguez73@hotmail.com,Carmen Domínguez Serrano,655 44 74 71,,false,false,2025-10-14 18:52:20,Uriage Bariésun Spray SPF50+ 200 ml,Uriage,21.90,true
 W000841-2,carmendominguez73@hotmail.com,Carmen Domínguez Serrano,655 44 74 71,,false,false,2025-10-14 18:52:20,Uriage Exfoliante Suave Facial 50 ml,Uriage,12.90,true
 W000842-1,ana.cruz@yahoo.es,Ana Cruz Calvo,648 81 95 57,,true,false,2025-10-14 22:47:48,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,16.44,true
@@ -1806,11 +1806,11 @@ W000923-4,bortega@hotmail.es,BEATRIZ ORTEGA GARRIDO,+34 610 847 309,1002333,true
 W000924-1,carlotacano74@hotmail.com,Carlota Cano Márquez,+34 614 975 537,,false,false,2025-11-24 18:23:14,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,6.80,true
 W000924-2,carlotacano74@hotmail.com,Carlota Cano Márquez,+34 614 975 537,,false,false,2025-11-24 18:23:14,Lazartigue Champú Clear 250 ml,Lazartigue,14.32,true
 W000924-3,carlotacano74@hotmail.com,Carlota Cano Márquez,+34 614 975 537,,false,false,2025-11-24 18:23:14,Vichy Dercos Champú Energizante 400 ml,Vichy,14.00,true
-W000925-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-11-24 20:40:02,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,14.80,true
-W000925-2,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-11-24 20:40:02,Lazartigue Champú Clear 250 ml,Lazartigue,14.32,true
-W000925-3,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-11-24 20:40:02,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,19.12,true
-W000925-4,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-11-24 20:40:02,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,18.32,true
-W000925-5,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2025-11-24 20:40:02,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,19.12,true
+W000925-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-11-24 20:40:02,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,14.80,true
+W000925-2,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-11-24 20:40:02,Lazartigue Champú Clear 250 ml,Lazartigue,14.32,true
+W000925-3,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-11-24 20:40:02,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,19.12,true
+W000925-4,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-11-24 20:40:02,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,18.32,true
+W000925-5,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2025-11-24 20:40:02,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,19.12,true
 W000926-1,silvia.canox@gmail.com,Silvia Cano León,751736506,1004657,false,false,2025-11-24 23:08:20,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,12.72,true
 W000926-2,silvia.canox@gmail.com,Silvia Cano León,751736506,1004657,false,false,2025-11-24 23:08:20,Avène Exfoliante Corporal 200 ml,Avène,11.12,true
 W000927-1,adrianmedina85@hotmail.com,Adrián Medina Calvo,653-23-90-30,,false,false,2025-11-25 16:42:37,Salvia Botanics Colágeno + Ácido Hialurónico 30 sobres,Salvia Botanics,14.32,false
@@ -1825,7 +1825,7 @@ W000931-1,raquelhernandez80@gmail.com,Raquel Hernández Santos,(+34) 681045437,,
 W000931-2,raquelhernandez80@gmail.com,Raquel Hernández Santos,(+34) 681045437,,true,false,2025-11-26 22:48:50,Bioderma Sensibio H2O Agua Micelar 500 ml,Bioderma,11.96,true
 W000931-3,raquelhernandez80@gmail.com,Raquel Hernández Santos,(+34) 681045437,,true,false,2025-11-26 22:48:50,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,21.52,true
 W000931-4,raquelhernandez80@gmail.com,Raquel Hernández Santos,(+34) 681045437,,true,false,2025-11-26 22:48:50,Vichy Minéral 89 Booster 50 ml,Vichy,23.92,true
-W000932-1,sara.suarez@gmail.com,Sara Suárez Santos,672633501,1005823,true,false,2025-11-27 08:19:54,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,18.32,true
+W000932-1,sara.suarez@gmail.com,Sara Suárez Santos,672633501,,true,false,2025-11-27 08:19:54,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,18.32,true
 W000933-1,victor.moralesromero@outlook.es,Víctor Morales,641 66 36 13,,false,false,2025-11-27 12:07:04,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,8.72,true
 W000934-1,amparo.martinez@hotmail.com,Amparo Martínez Calvo,,,false,false,2025-11-27 14:17:14,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,8.72,true
 W000935-1,julia.pena75@gmail.com,Julia Peña Martínez,610115116,,false,false,2025-11-27 16:03:46,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,21.52,true
@@ -1833,8 +1833,8 @@ W000935-2,julia.pena75@gmail.com,Julia Peña Martínez,610115116,,false,false,20
 W000936-1,carlota.santos@hotmail.com,Carlota Santos Domínguez,0034630094257,,false,false,2025-11-27 16:20:54,Salvia Botanics Fluido Solar SPF50 50 ml,Salvia Botanics,11.12,false
 W000937-1,martaperez@gmail.com,Marta Pérez Herrera,731140827,,false,false,2025-11-27 18:21:15,Martiderm Black Diamond Epigence Ampollas 30 uds,Martiderm,35.92,true
 W000938-1,andreamartin@gmail.com,Andrea Martín Vidal,612063291,,false,false,2025-11-27 20:06:52,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,7.92,true
-W000939-1," rosa.martinezpena@hotmail.es",Rosa Martínez,614479555,1003244,true,false,2025-11-27 20:19:37,Martiderm The Originals Proteos Liposome Ampollas 30 uds,Martiderm,30.32,true
-W000939-2,rosa.martinezpena@hotmail.es,Rosa Martínez,614479555,1003244,true,false,2025-11-27 20:19:37,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,21.52,true
+W000939-1," rosa.martinezpena@hotmail.es",Rosa Martínez,614479555,,true,false,2025-11-27 20:19:37,Martiderm The Originals Proteos Liposome Ampollas 30 uds,Martiderm,30.32,true
+W000939-2,rosa.martinezpena@hotmail.es,Rosa Martínez,614479555,,true,false,2025-11-27 20:19:37,ISDIN Fotoprotector Fusion Water Color SPF50 50 ml,ISDIN,21.52,true
 W000940-1,paula.ramirezdiaz@outlook.es,Paula Ramírez Díaz,676076734,,true,false,2025-11-27 21:10:56,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,5.52,true
 W000941-1,isuarez@gmail.com,Inés Suárez Blanco,625 97 91 86,,true,false,2025-11-27 21:38:44,Sesderma Azelac Ru Mascarilla Exfoliante 75 ml,Sesderma,19.92,true
 W000941-2,isuarez@gmail.com,Inés Suárez Blanco,625 97 91 86,,true,false,2025-11-27 21:38:44,Bioderma Atoderm Crema 500 ml,Bioderma,15.12,true
@@ -1862,8 +1862,8 @@ W000951-1,pilar.alonso@gmail.com,Pilar Alonso Rubio,0034652433700,,true,false,20
 W000952-1,marina.molina29@gmail.com,Marina Molina Marín,+34 663 464 228,,true,false,2025-11-28 18:15:26,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,12.72,true
 W000952-2,marina.molina29@gmail.com,Marina Molina Marín,+34 663 464 228,,true,false,2025-11-28 18:15:26,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,7.92,true
 W000953-1,MANUELGALLEGO91@HOTMAIL.COM,Manuel Gallego Navarro,+34 681 537 337,,true,false,2025-11-28 18:56:10,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,14.80,false
-W000954-1,begona.romero@outlook.es,Begoña Romero Gallego,+34 670 323 868,1001784,false,false,2025-11-28 21:30:10,Solgar Biotina 60 cápsulas,Solgar,12.72,true
-W000954-2,begona.romero@outlook.es,Begoña Romero Gallego,+34 670 323 868,1001784,false,false,2025-11-28 21:30:10,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,7.12,true
+W000954-1,begona.romero@outlook.es,Begoña Romero Gallego,+34 670 323 868,,false,false,2025-11-28 21:30:10,Solgar Biotina 60 cápsulas,Solgar,12.72,true
+W000954-2,begona.romero@outlook.es,Begoña Romero Gallego,+34 670 323 868,,false,false,2025-11-28 21:30:10,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,7.12,true
 W000955-1,amparomendez79@telefonica.net,Amparo Méndez Álvarez,636172813,,false,false,2025-11-28 21:40:38,Salvia Botanics Crema de Manos Reparadora 50 ml,Salvia Botanics,4.40,true
 W000955-2,amparomendez79@telefonica.net,Amparo Méndez Álvarez,636172813,,false,false,2025-11-28 21:40:38,La Roche-Posay Lipikar Baume AP+M 400 ml,La Roche-Posay,19.92,true
 W000956-1,antonio.romero76@gmail.com,Antonio Romero,(+34) 628430500,,false,false,2025-11-28 22:09:43,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,7.92,true
@@ -1900,9 +1900,9 @@ W000970-1,noelia.fernandez78@gmail.com,NOELIA FERNANDEZ PRIETO,643 95 05 04,,tru
 W000970-2,noelia.fernandez78@gmail.com,NOELIA FERNANDEZ PRIETO,643 95 05 04,,true,false,2025-11-29 16:19:07,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,7.92,true
 W000970-3,noelia.fernandez78@gmail.com,NOELIA FERNANDEZ PRIETO,643 95 05 04,,true,false,2025-11-29 16:19:07,Mustela Crema Pañal 1 2 3 100 ml,Mustela,7.92,true
 W000971-1,acabrera@gmail.com,Andrea Cabrera León,,,false,false,2025-11-29 20:05:47,Solgar Biotina 60 cápsulas,Solgar,12.72,true
-W000972-1,sergio.lozano@gmail.com,Sergio Lozano Fernández,790816706,1000796,false,false,2025-11-29 21:30:21,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,7.92,true
-W000972-2,sergio.lozano@gmail.com,Sergio Lozano Fernández,790816706,1000796,false,false,2025-11-29 21:30:21,Avène Cold Cream Stick Labial 4 g,Avène,5.52,true
-W000972-3,Sergio.lozano@gmail.com,Sergio Lozano Fernández,790816706,1000796,false,false,2025-11-29 21:30:21,Endocare Tensage Crema 50 ml,Endocare,35.92,true
+W000972-1,sergio.lozano@gmail.com,Sergio Lozano Fernández,790816706,,false,false,2025-11-29 21:30:21,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,7.92,true
+W000972-2,sergio.lozano@gmail.com,Sergio Lozano Fernández,790816706,,false,false,2025-11-29 21:30:21,Avène Cold Cream Stick Labial 4 g,Avène,5.52,true
+W000972-3,Sergio.lozano@gmail.com,Sergio Lozano Fernández,790816706,,false,false,2025-11-29 21:30:21,Endocare Tensage Crema 50 ml,Endocare,35.92,true
 W000973-1,blanca_cruz@hotmail.com,Blanca Cruz Méndez,696697195,1005657,false,false,2025-11-29 21:37:48,Olistic for Women 28 viales,Olistic,31.92,true
 W000974-1,veronicablanco@gmail.com,Verónica Blanco Romero,630743887,,false,false,2025-11-29 21:46:09,Gum Cepillo Interdental 8 uds,Gum,6.00,true
 W000974-2,veronicablanco@gmail.com,Verónica Blanco Romero,630743887,,false,false,2025-11-29 21:46:09,Mustela Gel Lavante Suave 500 ml,Mustela,10.32,true
@@ -1932,8 +1932,8 @@ W000986-2,blanca.romero18@gmail.com,Blanca Romero Cruz,657784214,,false,false,20
 W000987-1,raul_cano@yahoo.es,Raúl Cano Navarro,+34 670 624 113,,false,false,2025-11-30 18:41:10,CeraVe Crema Hidratante Corporal 454 g,CeraVe,14.32,true
 W000987-2,Raul_cano@yahoo.es,Raúl Cano Navarro,+34 670 624 113,,false,false,2025-11-30 18:41:10,La Roche-Posay Lipikar Baume AP+M 400 ml,La Roche-Posay,19.92,true
 W000988-1,ruben.rodriguez@gmail.com,Rubén  Rodríguez Méndez,655775051,1000827,false,false,2025-11-30 20:43:42,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,5.52,true
-W000989-1,ssuarez@gmail.com,Sara Suárez Jiménez,(+34) 632946990,1002945,false,false,2025-11-30 20:48:34,Suavinex Biberón Zero Zero 270 ml,Suavinex,11.92,true
-W000989-2,ssuarez@gmail.com,Sara Suárez Jiménez,(+34) 632946990,1002945,false,false,2025-11-30 20:48:34,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,15.12,true
+W000989-1,ssuarez@gmail.com,Sara Suárez Jiménez,(+34) 632946990,,false,false,2025-11-30 20:48:34,Suavinex Biberón Zero Zero 270 ml,Suavinex,11.92,true
+W000989-2,ssuarez@gmail.com,Sara Suárez Jiménez,(+34) 632946990,,false,false,2025-11-30 20:48:34,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,15.12,true
 W000990-1,natalia_guerrero@gmail.com,Natalia Guerrero Cruz,0034656021943,,false,false,2025-11-30 22:14:30,Oral-B Cabezales Recambio 4 uds,Oral-B,18.32,true
 W000991-1,noelia.pena60@gmail.com,Noelia Peña Delgado,676556784,,false,false,2025-11-30 22:25:51,Avène Cleanance Gel Limpiador 400 ml,Avène,12.40,true
 W000991-2,noelia.pena60@gmail.com,Noelia Peña Delgado,676556784,,false,false,2025-11-30 22:25:51,Sesderma Azelac Ru Mascarilla Exfoliante 75 ml,Sesderma,19.92,true
@@ -1942,9 +1942,9 @@ W000992-2,lorena.navarrogonzalez@yahoo.es,Lorena Navarro González,610 68 08 42,
 W000993-1,julia.fernandezcruz@gmail.com,Julia Fernández Cruz,690400035,,true,false,2025-11-30 22:51:58,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,7.92,true
 W000993-2,julia.fernandezcruz@gmail.com,Julia Fernández Cruz,690400035,,true,false,2025-11-30 22:51:58,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,12.72,true
 W000993-3,julia.fernandezcruz@gmail.com,Julia Fernández Cruz,690400035,,true,false,2025-11-30 22:51:58,CeraVe Limpiador Hidratante 473 ml,CeraVe,11.12,true
-W000994-1,alejandro.herrera@icloud.com,Alejandro Herrera Cruz,+34 693 303 495,1003195,true,false,2025-11-30 23:27:18,Vitis Encías Pasta 100 ml,Vitis,6.32,true
+W000994-1,alejandro.herrera@icloud.com,Alejandro Herrera Cruz,+34 693 303 495,,true,false,2025-11-30 23:27:18,Vitis Encías Pasta 100 ml,Vitis,6.32,true
 W000995-1,julia.diaz@gmail.com,Julia Diaz Moreno,,,false,false,2025-11-30 23:28:04,CeraVe Limpiador Hidratante 473 ml,CeraVe,11.12,true
-W000996-1,Teresanavarro88@gmail.com,Teresa Navarro Romero,766-35-92-09,1000142,false,false,2025-12-01 12:20:12,CeraVe Crema Hidratante 340 g,CeraVe,12.72,true
+W000996-1,Teresanavarro88@gmail.com,Teresa Navarro Romero,766-35-92-09,,false,false,2025-12-01 12:20:12,CeraVe Crema Hidratante 340 g,CeraVe,12.72,true
 W000997-1,lourdes.perez@gmail.com,Lourdes Pérez Suárez,680161039,,false,false,2025-12-01 14:03:27,Bioderma Sébium Gel Gommant 100 ml,Bioderma,10.80,true
 W000998-1,"rcortes@hotmail.com ",Rosa Cortés Méndez,,,false,false,2025-12-01 14:07:03,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,6.80,true
 W000999-1,vromero@hotmail.com,Verónica Romero,628189185,,false,false,2025-12-01 14:38:29,Solgar Biotina 60 cápsulas,Solgar,12.72,true
@@ -1970,8 +1970,8 @@ W001006-4,begona.gil35@hotmail.com,Sofía Gil Moreno,+34 695 174 490,1004967,fal
 W001007-1,teresamunoz88@gmail.com,Teresa Muñoz Gutiérrez,686 50 41 38,1006373,false,false,2025-12-01 20:59:52,Avène Pediatril Cold Cream 100 ml,Avène,11.60,true
 W001008-1,danielcalvo95@gmail.com,Daniel Calvo Castro,633601862,,true,false,2025-12-01 21:06:18,Salvia Botanics Crema Hidratante Ligera 50 ml,Salvia Botanics,10.32,true
 W001008-2,DANIELCALVO95@GMAIL.COM,Daniel Calvo Castro,633601862,,true,true,2025-12-01 21:06:18,Solgar Biotina 60 cápsulas,Solgar,12.72,true
-W001009-1,sonia.nunez@outlook.es,Sonia Núñez Ortiz,729985837,1006059,false,true,2025-12-01 21:47:54,ISDIN Baby Naturals Pasta Pañal 100 ml,ISDIN,7.12,true
-W001009-2,sonia.nunez@outlook.es,Sonia Núñez Ortiz,729985837,1006059,false,true,2025-12-01 21:47:54,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,14.80,true
+W001009-1,sonia.nunez@outlook.es,Sonia Núñez Ortiz,729985837,,false,true,2025-12-01 21:47:54,ISDIN Baby Naturals Pasta Pañal 100 ml,ISDIN,7.12,true
+W001009-2,sonia.nunez@outlook.es,Sonia Núñez Ortiz,729985837,,false,true,2025-12-01 21:47:54,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,14.80,true
 W001010-1,raquelhernandez80@gmail.com,Raquel Hernández,681-04-54-37,,true,false,2025-12-01 22:02:33,Uriage Agua Micelar Piel Sensible 500 ml,Uriage,10.32,true
 W001011-1,nataliaramos@yahoo.es,Natalia Ramos Muñoz,698098530,,true,false,2025-12-01 22:38:21,Vichy Dercos Champú Energizante 400 ml,Vichy,14.00,true
 W001011-2,nataliaramos@yahoo.es,Natalia Ramos Muñoz,698098530,,true,false,2025-12-01 22:38:21,Vichy Normaderm Exfoliante 125 ml,Vichy,11.60,true
@@ -2184,10 +2184,10 @@ W001110-1," lauracabrera84@gmail.com",Laura Cabrera Martín,,,false,false,2026-0
 W001111-1,saraalvarez79@gmail.com,SARA ÁLVAREZ,+34 659 903 684,,false,false,2026-01-05 23:25:50,Uriage Exfoliante Suave Facial 50 ml,Uriage,12.90,false
 W001111-2,saraalvarez79@gmail.com,SARA ÁLVAREZ,+34 659 903 684,,false,false,2026-01-05 23:25:50,"Arkopharma Melatonina 1,95 mg 30 comprimidos",Arkopharma,8.90,false
 W001112-1,hugomoreno81@gmail.com,Hugo Moreno,614103473,,true,false,2026-01-06 12:20:20,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,8.50,false
-W001113-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2026-01-06 16:38:32,Salvia Botanics Crema Hidratante Ligera 50 ml,Salvia Botanics,12.90,true
-W001113-2,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2026-01-06 16:38:32,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,true
-W001113-3,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2026-01-06 16:38:32,Sesderma Azelac Ru Mascarilla Exfoliante 75 ml,Sesderma,19.42,true
-W001113-4,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2026-01-06 16:38:32,Lacer Colutorio 500 ml,Lacer,8.50,true
+W001113-1,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2026-01-06 16:38:32,Salvia Botanics Crema Hidratante Ligera 50 ml,Salvia Botanics,12.90,true
+W001113-2,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2026-01-06 16:38:32,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,true
+W001113-3,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2026-01-06 16:38:32,Sesderma Azelac Ru Mascarilla Exfoliante 75 ml,Sesderma,19.42,true
+W001113-4,begonagonzalez74@outlook.es,Begoña González Suárez,,,true,false,2026-01-06 16:38:32,Lacer Colutorio 500 ml,Lacer,8.50,true
 W001114-1,Mercedes.prieto1@gmail.com,Mercedes Prieto Díaz,683-44-48-96,,false,false,2026-01-06 18:04:55,Solgar Biotina 60 cápsulas,Solgar,15.90,true
 W001114-2,mercedes.prieto1@gmail.com,Mercedes Prieto Díaz,683-44-48-96,,false,false,2026-01-06 18:04:55,Klorane Champú Seco a la Ortiga 150 ml,Klorane,10.90,true
 W001114-3,mercedes.prieto1@gmail.com,Mercedes Prieto Díaz,683-44-48-96,,false,false,2026-01-06 18:04:55,Lacer Colutorio 500 ml,Lacer,8.50,true
@@ -2204,9 +2204,9 @@ W001120-1,nuria_martinez@outlook.es,Nuria Martínez León,651554270,,true,false,
 W001120-2,nuria_martinez@outlook.es,Nuria Martínez León,651554270,,true,false,2026-01-07 22:21:31,Lazartigue Champú Clear 250 ml,Lazartigue,17.90,true
 W001121-1,jorge.medina@gmail.com,Jorge Medina León,661783139,,true,false,2026-01-08 21:40:06,Salvia Botanics Colágeno + Ácido Hialurónico 30 sobres,Salvia Botanics,17.90,false
 W001122-1,carmendominguez73@hotmail.com,Carmen Domínguez Serrano,655 44 74 71,,false,false,2026-01-08 21:56:03,Avène Exfoliante Corporal 200 ml,Avène,13.90,true
-W001123-1,ivanmarquez77@gmail.com,Iván Márquez Márquez,0034634640670,1000731,false,false,2026-01-08 23:15:55,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,18.50,false
-W001123-2,ivanmarquez77@gmail.com,Iván Márquez Márquez,0034634640670,1000731,false,false,2026-01-08 23:15:55,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,false
-W001123-3,"ivanmarquez77@gmail.com ",Iván Márquez Márquez,0034634640670,1000731,false,false,2026-01-08 23:15:55,Mustela Hydra Bébé Leche Corporal 500 ml,Mustela,17.90,false
+W001123-1,ivanmarquez77@gmail.com,Iván Márquez Márquez,0034634640670,,false,false,2026-01-08 23:15:55,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,18.50,false
+W001123-2,ivanmarquez77@gmail.com,Iván Márquez Márquez,0034634640670,,false,false,2026-01-08 23:15:55,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,false
+W001123-3,"ivanmarquez77@gmail.com ",Iván Márquez Márquez,0034634640670,,false,false,2026-01-08 23:15:55,Mustela Hydra Bébé Leche Corporal 500 ml,Mustela,17.90,false
 W001124-1,andreagallego@gmail.com,Andrea Gallego Fernández,,1002652,true,false,2026-01-09 08:51:54,Avène Pediatril Cold Cream 100 ml,Avène,14.50,false
 W001125-1,marina.suarez@gmail.com,Marina Suárez Rodríguez,651 84 67 40,,false,false,2026-01-09 20:43:21,Mustela Stelatopia Crema Emoliente 300 ml,Mustela,22.90,false
 W001125-2,marina.suarez@gmail.com,Marina Suárez Rodríguez,651 84 67 40,,false,false,2026-01-09 20:43:21,La Roche-Posay Lipikar Syndet AP+ 400 ml,La Roche-Posay,17.90,false
@@ -2235,8 +2235,8 @@ W001133-1,manuelgallego91@hotmail.com,Manuel Gallego Navarro,681-53-73-37,,true,
 W001133-2,manuelgallego91@hotmail.com,Manuel Gallego Navarro,681-53-73-37,,true,false,2026-01-13 21:18:39,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,13.83,false
 W001134-1,nuria.molina@icloud.com,Nuria Molina Domínguez,793 06 20 18,,false,false,2026-01-13 21:21:25,Bioderma Hydrabio Gel-Crema 40 ml,Bioderma,19.90,true
 W001135-1,nataliacruz86@gmail.com,Natalia Cruz López,681437368,,false,false,2026-01-14 12:50:10,Solgar Biotina 60 cápsulas,Solgar,13.99,true
-W001136-1,sara.suarez@gmail.com,Sara Suárez Santos,(+34) 672633501,1005823,true,false,2026-01-14 18:37:01,ISDIN Baby Naturals Pasta Pañal 100 ml,ISDIN,8.90,true
-W001136-2,sara.suarez@gmail.com,Sara Suárez Santos,(+34) 672633501,1005823,true,false,2026-01-14 18:37:01,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,10.90,true
+W001136-1,sara.suarez@gmail.com,Sara Suárez Santos,(+34) 672633501,,true,false,2026-01-14 18:37:01,ISDIN Baby Naturals Pasta Pañal 100 ml,ISDIN,8.90,true
+W001136-2,sara.suarez@gmail.com,Sara Suárez Santos,(+34) 672633501,,true,false,2026-01-14 18:37:01,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,10.90,true
 W001137-1,marina_ortiz@icloud.com,Marina Ortiz López,,,false,false,2026-01-16 08:33:22,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,true
 W001138-1,franciscohernandez@hotmail.es,Francisco Hernández,0034662134625,,false,false,2026-01-16 14:44:46,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,8.90,false
 W001138-2,franciscohernandez@hotmail.es,Francisco Hernández,0034662134625,,false,false,2026-01-16 14:44:46,Gum Cepillo Interdental 8 uds,Gum,7.50,false
@@ -2382,8 +2382,8 @@ W001216-3,jesus.morales59@gmail.com,Jesús Morales Herrera,654819301,,false,fals
 W001216-4,jesus.morales59@gmail.com,Jesús Morales Herrera,654819301,,false,false,2026-02-21 22:36:06,ISDIN Woman Antiestrías 250 ml,ISDIN,27.90,true
 W001217-1,ana.jimenez@gmail.com,Ana Jiménez Gil,617151505,1004777,true,false,2026-02-22 00:59:50,Mustela Maternité Crema Antiestrías 150 ml,Mustela,25.90,true
 W001217-2,ana.jimenez@gmail.com,Ana Jiménez Gil,617151505,1004777,true,false,2026-02-22 00:59:50,ISDIN Isdinceutics Night Peel 30 ml,ISDIN,49.90,true
-W001218-1,carmenrubio@gmail.com,Carmen Rubio,659092747,1001665,false,false,2026-02-22 08:25:36,Lacer Pasta Dental 125 ml,Lacer,6.90,true
-W001218-2,carmenrubio@gmail.com,Carmen Rubio,659092747,1001665,false,true,2026-02-22 08:25:36,Avène Cicalfate+ Crema Reparadora 40 ml,Avène,12.90,true
+W001218-1,carmenrubio@gmail.com,Carmen Rubio,659092747,,false,false,2026-02-22 08:25:36,Lacer Pasta Dental 125 ml,Lacer,6.90,true
+W001218-2,carmenrubio@gmail.com,Carmen Rubio,659092747,,false,true,2026-02-22 08:25:36,Avène Cicalfate+ Crema Reparadora 40 ml,Avène,12.90,true
 W001219-1,patriciamendez71@hotmail.com,Patricia Méndez Cano,798-39-50-74,,false,false,2026-02-22 21:02:20,Salvia Botanics Exfoliante Corporal Sal y Romero 200 ml,Salvia Botanics,9.90,true
 W001219-2,patriciamendez71@hotmail.com,Patricia Méndez Cano,798-39-50-74,,false,false,2026-02-22 21:02:20,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,18.18,true
 W001220-1,mariacalvo87@hotmail.com,María Jesús Calvo,,1001633,false,false,2026-02-22 21:37:30,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,false
@@ -2397,8 +2397,8 @@ W001222-2,david_ruiz@hotmail.es,David Ruiz Cabrera,621704589,,false,false,2026-0
 W001222-3,david_ruiz@hotmail.es,David Ruiz Cabrera,621704589,,false,false,2026-02-22 22:51:48,Bioderma Sensibio H2O Agua Micelar 500 ml,Bioderma,14.95,true
 W001222-4,david_ruiz@hotmail.es,David Ruiz Cabrera,621704589,,false,false,2026-02-22 22:51:48,Avène Agua Termal Spray 300 ml,Avène,12.50,true
 W001223-1,juliaruiz@hotmail.es,Julia Ruiz García,656355344,,true,false,2026-02-23 08:03:56,Salvia Botanics Aceite Corporal Seco 100 ml,Salvia Botanics,11.90,true
-W001224-1,ivanmarquez77@gmail.com,Iván  Márquez Márquez,634640670,1000731,false,false,2026-02-23 12:53:49,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,18.50,false
-W001224-2,ivanmarquez77@gmail.com,Iván  Márquez Márquez,634640670,1000731,false,false,2026-02-23 12:53:49,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,false
+W001224-1,ivanmarquez77@gmail.com,Iván  Márquez Márquez,634640670,,false,false,2026-02-23 12:53:49,La Roche-Posay Effaclar Peeling Micro-Exfoliante 400 ml,La Roche-Posay,18.50,false
+W001224-2,ivanmarquez77@gmail.com,Iván  Márquez Márquez,634640670,,false,false,2026-02-23 12:53:49,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,false
 W001225-1,maria.castro@hotmail.es,María Jesús Castro Muñoz,,,false,false,2026-02-23 21:04:08,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,false
 W001225-2,maria.castro@hotmail.es,María Jesús Castro Muñoz,,,false,false,2026-02-23 21:04:08,Sesderma Hidraloe Gel 250 ml,Sesderma,11.77,false
 W001225-3,maria.castro@hotmail.es,María Jesús Castro Muñoz,,,false,false,2026-02-23 21:04:08,Eucerin Hyaluron-Filler Crema de Día 50 ml,Eucerin,34.90,false
@@ -2862,8 +2862,8 @@ W001444-1,msanchez@hotmail.com,Marcos Sánchez Díaz,(+34) 697146504,,true,false
 W001445-1,manuelgallego91@hotmail.com,Manuel Gallego Navarro,681537337,,true,false,2026-06-02 16:54:35,Heliocare 360 Water Gel SPF50 50 ml,Heliocare,28.14,false
 W001446-1,mariacalvo87@hotmail.com,María Jesús Calvo Jiménez,,1001633,false,false,2026-06-02 18:14:17,Mustela Gel Lavante Suave 500 ml,Mustela,12.90,false
 W001447-1,raquelortiz80@gmail.com,Raquel Ortiz Cortés,,,false,false,2026-06-02 20:03:40,Lacer Colutorio 500 ml,Lacer,8.50,true
-W001448-1,TERESANAVARRO88@GMAIL.COM,Teresa Navarro Romero,766359209,1000142,false,false,2026-06-02 22:22:13,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,true
-W001448-2,teresanavarro88@gmail.com,Teresa Navarro Romero,766359209,1000142,false,false,2026-06-02 22:22:13,Heliocare 360 Gel Oil-Free SPF50 50 ml,Heliocare,28.48,true
+W001448-1,TERESANAVARRO88@GMAIL.COM,Teresa Navarro Romero,766359209,,false,false,2026-06-02 22:22:13,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,true
+W001448-2,teresanavarro88@gmail.com,Teresa Navarro Romero,766359209,,false,false,2026-06-02 22:22:13,Heliocare 360 Gel Oil-Free SPF50 50 ml,Heliocare,28.48,true
 W001449-1,mserrano@hotmail.com,Miguel Serrano Delgado,654 91 41 61,1003589,false,false,2026-06-03 20:42:30,Klorane Champú a la Avena 400 ml,Klorane,11.90,false
 W001450-1,miguel.cabreraalonso@gmail.com,Miguel Cabrera Alonso,0034788672304,,false,false,2026-06-04 08:53:00,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,10.90,false
 W001450-2,miguel.cabreraalonso@gmail.com,Miguel Cabrera Alonso,0034788672304,,false,false,2026-06-04 08:53:00,Klorane Champú Seco a la Ortiga 150 ml,Klorane,10.90,false
@@ -3048,8 +3048,8 @@ W001547-5,cleon@gmail.com,Carmen León Guerrero,,,false,false,2026-07-06 18:40:5
 W001548-1,claudia_fernandez@gmail.com,Claudia Fernández Ruiz,,,false,false,2026-07-06 20:31:59,Vitis Encías Pasta 100 ml,Vitis,7.90,false
 W001549-1,claudia_sanchez@gmail.com,Claudia Sánchez Guerrero,640224307,,true,false,2026-07-06 22:31:12,Salvia Botanics Sérum Hialurónico 30 ml,Salvia Botanics,14.90,false
 W001550-1,claudia.nunez@gmail.com,Claudia Núñez Núñez,661 57 11 02,1004291,false,false,2026-07-07 22:48:51,ISDIN Fotoprotector Fusion Water SPF50 50 ml,ISDIN,24.90,false
-W001551-1,teresanavarro88@gmail.com,Teresa Navarro Romero,+34 766 359 209,1000142,false,false,2026-07-08 12:06:48,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,true
-W001551-2,teresanavarro88@gmail.com,Teresa Navarro Romero,+34 766 359 209,1000142,false,false,2026-07-08 12:06:48,Vitis Encías Pasta 100 ml,Vitis,7.90,true
+W001551-1,teresanavarro88@gmail.com,Teresa Navarro Romero,+34 766 359 209,,false,false,2026-07-08 12:06:48,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,true
+W001551-2,teresanavarro88@gmail.com,Teresa Navarro Romero,+34 766 359 209,,false,false,2026-07-08 12:06:48,Vitis Encías Pasta 100 ml,Vitis,7.90,true
 W001552-1,nmartinez@hotmail.es,Natalia Martínez Garrido,759 27 97 16,,false,false,2026-07-08 22:54:46,ISDIN Fotoprotector Wet Skin SPF50 250 ml,ISDIN,21.76,false
 W001552-2,nmartinez@hotmail.es,Natalia Martínez Garrido,759 27 97 16,,false,false,2026-07-08 22:54:46,Lacer Colutorio 500 ml,Lacer,8.50,false
 W001553-1,ainhoa.leon@gmail.com,Ainhoa León Fernández,,,false,true,2026-07-09 10:06:40,Chicco Toallitas Delicadas 72 uds,Chicco,3.90,false
@@ -3109,9 +3109,9 @@ W001580-1,patriciavazquez@hotmail.com,Patricia Vázquez Santos,661495492,,false,
 W001580-2,patriciavazquez@hotmail.com,Patricia Vázquez Santos,661495492,,false,true,2026-07-16 21:21:17,Salvia Botanics Crema Hidratante Ligera 50 ml,Salvia Botanics,12.90,false
 W001581-1," inigo_dominguez@gmail.com",Íñigo Domínguez González,624-91-38-86,,false,true,2026-07-16 22:56:50,Avène Spray Solar SPF50+ 200 ml,Avène,26.90,true
 W001581-2,inigo_dominguez@gmail.com,Íñigo Domínguez González,624-91-38-86,,false,false,2026-07-16 22:56:50,La Roche-Posay Anthelios Spray Invisible SPF50+ 200 ml,La Roche-Posay,27.50,true
-W001582-1,sara.pena35@gmail.com,Sara Peña Delgado,(+34) 650485136,1004387,true,false,2026-07-17 00:03:15,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,7.52,true
-W001582-2,SARA.PENA35@GMAIL.COM,Sara Peña Delgado,(+34) 650485136,1004387,true,true,2026-07-17 00:03:15,Mustela Hydra Bébé Leche Corporal 500 ml,Mustela,17.90,true
-W001582-3,sara.pena35@gmail.com,Sara Peña Delgado,(+34) 650485136,1004387,true,false,2026-07-17 00:03:15,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,true
+W001582-1,sara.pena35@gmail.com,Sara Peña Delgado,(+34) 650485136,,true,false,2026-07-17 00:03:15,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,7.52,true
+W001582-2,SARA.PENA35@GMAIL.COM,Sara Peña Delgado,(+34) 650485136,,true,true,2026-07-17 00:03:15,Mustela Hydra Bébé Leche Corporal 500 ml,Mustela,17.90,true
+W001582-3,sara.pena35@gmail.com,Sara Peña Delgado,(+34) 650485136,,true,false,2026-07-17 00:03:15,ISDIN Ureadin Crema de Manos 50 ml,ISDIN,6.90,true
 W001583-1,LMARTINEZ@GMAIL.COM,Lucía Martínez Pérez,(+34) 753621888,,true,false,2026-07-17 16:49:19,Sensodyne Repair & Protect 75 ml,Sensodyne,6.50,true
 W001584-1,nuria.castro74@telefonica.net,Nuria Castro Rubio,,,true,false,2026-07-17 22:35:40,ISDIN Baby Naturals Pasta Pañal 100 ml,ISDIN,8.90,true
 W001584-2,nuria.castro74@telefonica.net,Nuria Castro Rubio,,,true,false,2026-07-17 22:35:40,Aquilea Magnesio + Potasio 28 comprimidos,Aquilea,9.90,true
@@ -3243,7 +3243,7 @@ W001648-2,mariacabrera@gmail.com,María Cabrera,633054837,,false,false,2026-08-0
 W001648-3,mariacabrera@gmail.com,María Cabrera,633054837,,false,false,2026-08-04 22:41:18,Avène Fluido Solar Color SPF50+ 50 ml,Avène,20.15,false
 W001648-4,mariacabrera@gmail.com,María Cabrera,633054837,,false,true,2026-08-04 22:41:18,Sesderma Azelac Ru Mascarilla Exfoliante 75 ml,Sesderma,24.90,false
 W001649-1,ana.cruz@yahoo.es,Ana Cruz Calvo,648819557,,true,false,2026-08-05 16:55:24,Avène Spray Solar SPF50+ 200 ml,Avène,26.90,true
-W001650-1,eva_castro@gmail.com,EVA CASTRO LOZANO,640-02-47-55,1001962,true,false,2026-08-05 18:19:37,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,true
+W001650-1,eva_castro@gmail.com,EVA CASTRO LOZANO,640-02-47-55,,true,false,2026-08-05 18:19:37,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,true
 W001651-1,ana.cruz@yahoo.es,Ana Cruz,+34 648 819 557,,true,false,2026-08-05 21:45:10,Heliocare 360 Water Gel SPF50 50 ml,Heliocare,33.90,true
 W001652-1,rociomartin@hotmail.com,Rocío Martín Gil,620 61 64 48,1002049,false,false,2026-08-06 10:25:49,Uriage Bariésun Spray SPF50+ 200 ml,Uriage,19.71,false
 W001653-1,raquelhernandez80@gmail.com,Raquel Hernández Santos,(+34) 681045437,,true,false,2026-08-06 12:56:11,Avène Gel Exfoliante Suave 75 ml,Avène,14.90,true
@@ -3403,9 +3403,9 @@ W001725-1,claudia.lozano23@gmail.com,Claudia Lozano Torres,,,false,false,2026-08
 W001725-2,claudia.lozano23@gmail.com,Claudia Lozano Torres,,,false,false,2026-08-29 23:32:52,La Roche-Posay Lipikar Syndet AP+ 400 ml,La Roche-Posay,17.90,true
 W001726-1,victor.munoz@hotmail.com,Víctor Muñoz Rubio,669848908,,false,false,2026-08-30 00:23:02,Solgar Biotina 60 cápsulas,Solgar,15.90,false
 W001727-1,luis.gutierrez72@outlook.es,Luis Gutiérrez Molina,0034662813372,,false,false,2026-08-30 08:37:15,Suavinex Chupete Silicona 6-18 m,Suavinex,6.50,true
-W001728-1,eva_castro@gmail.com,Eva Castro,640024755,1001962,true,false,2026-08-30 16:14:01,Gum Cepillo Interdental 8 uds,Gum,7.50,true
-W001728-2,eva_castro@gmail.com,Eva Castro,640024755,1001962,true,false,2026-08-30 16:14:01,Vitis Encías Pasta 100 ml,Vitis,7.90,true
-W001728-3,eva_castro@gmail.com,Eva Castro,640024755,1001962,true,false,2026-08-30 16:14:01,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,true
+W001728-1,eva_castro@gmail.com,Eva Castro,640024755,,true,false,2026-08-30 16:14:01,Gum Cepillo Interdental 8 uds,Gum,7.50,true
+W001728-2,eva_castro@gmail.com,Eva Castro,640024755,,true,false,2026-08-30 16:14:01,Vitis Encías Pasta 100 ml,Vitis,7.90,true
+W001728-3,eva_castro@gmail.com,Eva Castro,640024755,,true,false,2026-08-30 16:14:01,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,true
 W001729-1,mariagil@gmail.com,María Jesús Gil Romero,643553865,,false,false,2026-08-30 16:20:35,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,23.90,false
 W001729-2,mariagil@gmail.com,María Jesús Gil Romero,643553865,,false,false,2026-08-30 16:20:35,Salvia Botanics Champú Fortalecedor 300 ml,Salvia Botanics,8.50,false
 W001729-3,mariagil@gmail.com,María Jesús Gil Romero,643553865,,false,false,2026-08-30 16:20:35,Vitis Encías Pasta 100 ml,Vitis,7.90,false
@@ -3516,10 +3516,10 @@ W001784-1,ana.cruz@yahoo.es,Ana Cruz Calvo,648-81-95-57,,true,false,2026-09-14 2
 W001784-2,ana.cruz@yahoo.es,Ana Cruz Calvo,648-81-95-57,,true,false,2026-09-14 20:52:41,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,15.90,true
 W001785-1,inigo_munoz@hotmail.com,Íñigo Muñoz Medina,(+34) 662007810,,false,true,2026-09-14 21:26:16,Sensodyne Repair & Protect 75 ml,Sensodyne,6.50,false
 W001785-2,inigo_munoz@hotmail.com,Íñigo Muñoz Medina,(+34) 662007810,,false,false,2026-09-14 21:26:16,Avène Pediatril Cold Cream 100 ml,Avène,14.50,false
-W001786-1,celia.sanz@gmail.com,Celia  Sanz Blanco,657 80 13 05,1000159,true,false,2026-09-15 12:14:25,La Roche-Posay Lipikar Baume AP+M 400 ml,La Roche-Posay,24.90,true
-W001786-2,celia.sanz@gmail.com,Celia  Sanz Blanco,657 80 13 05,1000159,true,false,2026-09-15 12:14:25,Vitis Encías Pasta 100 ml,Vitis,7.90,true
-W001786-3,celia.sanz@gmail.com,Celia  Sanz Blanco,657 80 13 05,1000159,true,false,2026-09-15 12:14:25,Avène Cold Cream Stick Labial 4 g,Avène,6.90,true
-W001786-4,CELIA.SANZ@GMAIL.COM,Celia  Sanz Blanco,657 80 13 05,1000159,true,false,2026-09-15 12:14:25,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,9.90,true
+W001786-1,celia.sanz@gmail.com,Celia  Sanz Blanco,657 80 13 05,,true,false,2026-09-15 12:14:25,La Roche-Posay Lipikar Baume AP+M 400 ml,La Roche-Posay,24.90,true
+W001786-2,celia.sanz@gmail.com,Celia  Sanz Blanco,657 80 13 05,,true,false,2026-09-15 12:14:25,Vitis Encías Pasta 100 ml,Vitis,7.90,true
+W001786-3,celia.sanz@gmail.com,Celia  Sanz Blanco,657 80 13 05,,true,false,2026-09-15 12:14:25,Avène Cold Cream Stick Labial 4 g,Avène,6.90,true
+W001786-4,CELIA.SANZ@GMAIL.COM,Celia  Sanz Blanco,657 80 13 05,,true,false,2026-09-15 12:14:25,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,9.90,true
 W001787-1,ivazquez@hotmail.com,irene vázquez sánchez,,,true,false,2026-09-15 14:00:34,Ana María Lajusticia Colágeno con Magnesio 450 g,Ana María Lajusticia,21.90,true
 W001787-2,ivazquez@hotmail.com,irene vázquez sánchez,,,true,false,2026-09-15 14:00:34,Neovital Colágeno Bioactivo 30 sobres,Neovital,26.90,true
 W001788-1,sara_gomez@hotmail.com,Sara Gómez Castillo,695 10 54 69,,false,false,2026-09-15 20:32:10,La Roche-Posay Effaclar Duo+M 40 ml,La Roche-Posay,21.50,false
@@ -3587,7 +3587,7 @@ W001822-1,asantos@gmail.com,Ana Belén Santos Iglesias,,,false,true,2026-09-29 1
 W001823-1,franciscohernandez@hotmail.es,Francisco Hernández,662-13-46-25,,false,false,2026-09-29 20:40:09,Salvia Botanics Exfoliante Enzimático 75 ml,Salvia Botanics,10.90,false
 W001824-1,marta_guerrero@gmail.com,Marta Guerrero Alonso,688713548,,false,false,2026-09-29 21:31:15,Bioderma Sébium Gel Gommant 100 ml,Bioderma,13.50,false
 W001824-2,marta_guerrero@gmail.com,Marta Guerrero Alonso,688713548,,false,false,2026-09-29 21:31:15,Salvia Botanics Agua Micelar Calmante 400 ml,Salvia Botanics,6.68,false
-W001825-1,anaprieto87@hotmail.com,Ana Belén Prieto Gómez,,1000585,true,false,2026-09-29 22:21:53,Mustela Crema Pañal 1 2 3 100 ml,Mustela,9.90,false
+W001825-1,anaprieto87@hotmail.com,Ana Belén Prieto Gómez,,,true,false,2026-09-29 22:21:53,Mustela Crema Pañal 1 2 3 100 ml,Mustela,9.90,false
 W001826-1,diego_gomez@gmail.com,Diego Gómez Alonso,,,true,false,2026-09-30 18:57:16,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,18.90,false
 W001827-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2026-09-30 21:01:55,ISDIN Fotoprotector Fusion Water SPF50 50 ml,ISDIN,24.90,true
 W001828-1,PAULAALONSO@TELEFONICA.NET,Paula Alonso Díaz,667 06 11 49,,false,false,2026-09-30 21:55:56,ISDIN Baby Naturals Pasta Pañal 100 ml,ISDIN,8.90,true
@@ -3707,8 +3707,8 @@ W001883-1,ainhoa.sanchezgomez@gmail.com,Ainhoa Sánchez Gómez,(+34) 647254310,1
 W001884-1,eva.dominguez44@yahoo.es,Eva Domínguez Cano,762955642,,false,false,2026-10-19 20:04:49,Salvia Botanics Leche Corporal Bebé 400 ml,Salvia Botanics,9.90,false
 W001885-1,carlos_blanco@gmail.com,Carlos Blanco Sanz,+34 679 845 328,,true,false,2026-10-20 12:30:36,Avène Fluido Solar Color SPF50+ 50 ml,Avène,22.90,false
 W001886-1,patricia.prieto@hotmail.com,Patricia Prieto Vázquez,,,true,false,2026-10-20 16:59:30,Sensodyne Repair & Protect 75 ml,Sensodyne,6.50,false
-W001887-1,rocionunez77@gmail.com,Rocío Núñez Alonso,652 44 61 82,1006211,false,false,2026-10-20 18:04:43,Vitis Encías Pasta 100 ml,Vitis,7.90,true
-W001887-2,rocionunez77@gmail.com,Rocío Núñez Alonso,652 44 61 82,1006211,false,false,2026-10-20 18:04:43,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,true
+W001887-1,rocionunez77@gmail.com,Rocío Núñez Alonso,652 44 61 82,,false,false,2026-10-20 18:04:43,Vitis Encías Pasta 100 ml,Vitis,7.90,true
+W001887-2,rocionunez77@gmail.com,Rocío Núñez Alonso,652 44 61 82,,false,false,2026-10-20 18:04:43,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,true
 W001888-1,marinamolina@hotmail.com,Marina Molina Marín,(+34) 663464228,,true,false,2026-10-20 23:03:02,"Arkopharma Melatonina 1,95 mg 30 comprimidos",Arkopharma,8.90,true
 W001888-2,marinamolina@hotmail.com,Marina Molina Marín,(+34) 663464228,,true,false,2026-10-20 23:03:02,Salvia Botanics Crema Hidratante Ligera 50 ml,Salvia Botanics,12.90,true
 W001889-1,agarrido@gmail.com,Ainhoa Garrido,730940515,,true,false,2026-10-21 10:55:12,Vitis Encías Pasta 100 ml,Vitis,7.90,true
@@ -3796,8 +3796,8 @@ W001926-3,sofia_alvarez@hotmail.com,Sofia Alvarez Gonzalez,,,false,true,2026-11-
 W001927-1,silvia.serrano75@gmail.com,Silvia Serrano Cabrera,616 75 88 16,,false,false,2026-11-02 18:12:20,ISDIN Isdinceutics Flavo-C Ampollas 10 uds,ISDIN,29.90,true
 W001928-1,"jesus.morales59@gmail.com ",Jesús Morales Herrera,654-81-93-01,,false,false,2026-11-03 00:02:30,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,15.90,true
 W001928-2,jesus.morales59@gmail.com,Jesús Morales Herrera,654-81-93-01,,false,false,2026-11-03 00:02:30,Avène Gel Exfoliante Suave 75 ml,Avène,14.90,true
-W001929-1,celia.sanz@gmail.com,Celia Sanz Blanco,657 80 13 05,1000159,true,false,2026-11-03 18:33:11,La Roche-Posay Lipikar Syndet AP+ 400 ml,La Roche-Posay,17.90,true
-W001929-2,celia.sanz@gmail.com,Celia Sanz Blanco,657 80 13 05,1000159,true,false,2026-11-03 18:33:11,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,true
+W001929-1,celia.sanz@gmail.com,Celia Sanz Blanco,657 80 13 05,,true,false,2026-11-03 18:33:11,La Roche-Posay Lipikar Syndet AP+ 400 ml,La Roche-Posay,17.90,true
+W001929-2,celia.sanz@gmail.com,Celia Sanz Blanco,657 80 13 05,,true,false,2026-11-03 18:33:11,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,true
 W001930-1,beatriz.moreno@gmail.com,Beatriz Moreno León,746719955,,false,false,2026-11-04 18:42:45,Neutrogena Crema de Manos Concentrada 50 ml,Neutrogena,5.90,true
 W001930-2,beatriz.moreno@gmail.com,Beatriz Moreno León,746719955,,false,false,2026-11-04 18:42:45,Lacer Colutorio 500 ml,Lacer,8.50,true
 W001931-1,rtorres@yahoo.es,Rocío Torres Martínez,,,false,false,2026-11-04 22:06:49,Ducray Kelual DS Champú 100 ml,Ducray,15.90,false
@@ -3843,7 +3843,7 @@ W001948-3,carlos.rodriguez@gmail.com,Carlos Rodríguez Méndez,,,false,false,202
 W001949-1," monica.hernandezcastillo@gmail.com",Mónica Hernández Castillo,0034620236905,,false,false,2026-11-12 10:10:00,Oral-B Cabezales Recambio 4 uds,Oral-B,22.90,false
 W001950-1,luis.gallego@gmail.com,Luis Gallego Prieto,+34 656 597 130,,false,false,2026-11-12 10:24:52,Vichy Dercos Champú Energizante 400 ml,Vichy,17.50,true
 W001950-2,luis.gallego@gmail.com,Luis Gallego Prieto,+34 656 597 130,,false,false,2026-11-12 10:24:52,Solgar Vitamina C 1000 mg 100 cápsulas,Solgar,19.90,true
-W001951-1," ruben.serrano@gmail.com",Rubén  Serrano Torres,725 46 65 20,1001718,false,false,2026-11-12 18:39:45,Neutrogena Crema de Manos Concentrada 50 ml,Neutrogena,5.90,false
+W001951-1," ruben.serrano@gmail.com",Rubén  Serrano Torres,725 46 65 20,,false,false,2026-11-12 18:39:45,Neutrogena Crema de Manos Concentrada 50 ml,Neutrogena,5.90,false
 W001952-1,begonagonzalez74@outlook.es,Begoña González Suárez,,1001075,true,false,2026-11-12 22:17:48,Neutrogena Crema de Manos Concentrada 50 ml,Neutrogena,4.72,true
 W001952-2,BEGONAGONZALEZ74@OUTLOOK.ES,Begoña González Suárez,,1001075,true,false,2026-11-12 22:17:48,Nuxe Rêve de Miel Bálsamo Labial 15 g,Nuxe,9.90,true
 W001953-1,"lorena_lozano@hotmail.com ",LORENA LOZANO MÉNDEZ,636169098,,true,false,2026-11-14 10:20:07,Uriage Exfoliante Suave Facial 50 ml,Uriage,12.90,false
@@ -4003,8 +4003,8 @@ W002032-3,alba.garciacalvo@gmail.com,Alba García Calvo,+34 620 649 881,1001559,
 W002032-4,alba.garciacalvo@gmail.com,Alba García Calvo,+34 620 649 881,1001559,false,false,2026-11-27 22:15:56,Bioderma Sébium Gel Gommant 100 ml,Bioderma,10.80,true
 W002033-1,maria.gomez@gmail.com,María Gómez Méndez,686 52 30 04,,true,false,2026-11-27 22:28:36,CeraVe Crema Hidratante Corporal 454 g,CeraVe,14.32,true
 W002033-2,maria.gomez@gmail.com,María Gómez Méndez,686 52 30 04,,true,false,2026-11-27 22:28:36,Nuxe Exfoliante Facial Rêve de Miel 50 ml,Nuxe,12.72,true
-W002034-1,teresanavarro88@gmail.com,Teresa Navarro Romero,(+34) 766359209,1000142,false,false,2026-11-27 22:35:57,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,19.12,true
-W002034-2,teresanavarro88@gmail.com,Teresa Navarro Romero,(+34) 766359209,1000142,false,false,2026-11-27 22:35:57,Martiderm Platinum Photo-Age Ampollas 30 uds,Martiderm,33.52,true
+W002034-1,teresanavarro88@gmail.com,Teresa Navarro Romero,(+34) 766359209,,false,false,2026-11-27 22:35:57,Pilexil Forte Anticaída Cápsulas 100 uds,Pilexil,19.12,true
+W002034-2,teresanavarro88@gmail.com,Teresa Navarro Romero,(+34) 766359209,,false,false,2026-11-27 22:35:57,Martiderm Platinum Photo-Age Ampollas 30 uds,Martiderm,33.52,true
 W002035-1,danielcano@gmail.com,Daniel Cano Serrano,(+34) 664833970,,false,false,2026-11-27 22:41:19,CeraVe Crema Hidratante Corporal 454 g,CeraVe,14.32,true
 W002036-1,manuel_garrido@gmail.com,Manuel Garrido Rodríguez,615607231,,false,false,2026-11-27 22:54:11,Lazartigue Champú Clear 250 ml,Lazartigue,14.32,true
 W002037-1,acabrera@gmail.com,Andrea Cabrera,,,false,false,2026-11-27 23:17:42,Solgar Biotina 60 cápsulas,Solgar,12.72,true
@@ -4112,7 +4112,7 @@ W002084-1,sonia.nunez@outlook.es,Sonia Núñez Ortiz,729985837,1006059,false,fal
 W002084-2,sonia.nunez@outlook.es,Sonia Núñez Ortiz,729985837,1006059,false,false,2026-11-29 22:45:32,"Arkopharma Melatonina 1,95 mg 30 comprimidos",Arkopharma,7.12,true
 W002085-1,lorenacabrera@hotmail.com,Lorena Cabrera Ortega,664 96 92 13,,false,false,2026-11-29 23:01:36,Chicco Toallitas Delicadas 72 uds,Chicco,3.12,true
 W002086-1,lorenalozano70@hotmail.com,Lorena Lozano Méndez,+34 636 169 098,,true,false,2026-11-29 23:24:05,Uriage Exfoliante Suave Facial 50 ml,Uriage,10.32,false
-W002087-1,BEATRIZ.MUNOZLEON@GMAIL.COM,Beatriz Muñoz León,777426325,1003362,false,false,2026-11-29 23:29:58,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,15.12,true
+W002087-1,BEATRIZ.MUNOZLEON@GMAIL.COM,Beatriz Muñoz León,777426325,,false,false,2026-11-29 23:29:58,Arkopharma Arkosol Advance 30 cápsulas,Arkopharma,15.12,true
 W002088-1,laurarubio86@gmail.com,Laura Rubio Ramos,,,false,false,2026-11-30 08:20:03,Sesderma Azelac Ru Mascarilla Exfoliante 75 ml,Sesderma,19.92,true
 W002089-1,amparogonzalez@outlook.es,Amparo González Delgado,,,false,true,2026-11-30 10:34:09,Lacer Pasta Dental 125 ml,Lacer,5.52,true
 W002090-1,pablo_ramos@gmail.com,Pablo Ramos Medina,754107305,,false,false,2026-11-30 10:35:10,Suavinex Chupete Silicona 6-18 m,Suavinex,5.20,true

@@ -265,6 +265,10 @@ const verdad = [];
 const muestraMovil = new Set(); // personas cuyo móvil aparece en al menos una fila
 const ordenar = (a, b) => a.fecha - b.fecha;
 
+// Dos tercios de quienes dan la tarjeta online empiezan a darla más tarde (la añaden a su cuenta):
+// sus pedidos anteriores llegan sin tarjeta. Es lo que provoca fusiones de fichas en el CRM.
+const desdeTarjetaWeb = (p) => (p.id % 3 !== 1 ? new Date(p.alta.getTime() + ((p.id * 7919) % 540) * DIA) : p.alta);
+
 // --- pedidos web ---
 const web = [];
 let nPedido = 0;
@@ -281,7 +285,7 @@ for (const c of compras.filter((c) => c.canal === "web").sort(ordenar)) {
     let e = fmtEmail(email);
     const id = `W${String(nPedido).padStart(6, "0")}-${i + 1}`;
     if (telefono) muestraMovil.add(p.id);
-    web.push({ order_id: id, email: e, full_name: nombre, phone: telefono, loyalty_card: p.tarjeta && p.daTarjetaWeb ? p.tarjeta : "", is_guest: p.registrado ? "false" : "true", is_gift: l.regalo ? "true" : "false", ordered_at: fWeb(c.fecha), product: l.prod.producto, brand: l.prod.marca, amount_eur: l.importe.toFixed(2), consent_email: consent });
+    web.push({ order_id: id, email: e, full_name: nombre, phone: telefono, loyalty_card: p.tarjeta && p.daTarjetaWeb && c.fecha >= desdeTarjetaWeb(p) ? p.tarjeta : "", is_guest: p.registrado ? "false" : "true", is_gift: l.regalo ? "true" : "false", ordered_at: fWeb(c.fecha), product: l.prod.producto, brand: l.prod.marca, amount_eur: l.importe.toFixed(2), consent_email: consent });
     verdad.push({ source_name: "web_orders", source_row_id: id, person_id: p.id });
   });
 }
@@ -345,6 +349,10 @@ const prospectos = [...C].filter((id) => !compradores.has(id));
 const familiasVisibles = familias.filter(([a, b]) => muestraMovil.has(a) && muestraMovil.has(b));
 const dosEmailsVisibles = conDosEmails.filter((p) => (usoEmail2.get(p.id) || 0) >= 2);
 
+const tardias = new Set();
+{ const sin = new Set(), con = new Set();
+  for (const f of web) { const pid = verdad.find((v) => v.source_row_id === f.order_id)?.person_id; if (!pid) continue; (f.loyalty_card ? con : sin).add(pid); }
+  for (const pid of con) if (sin.has(pid) && T.has(pid)) tardias.add(pid); }
 const gt = {
   semilla: SEMILLA,
   periodo: { desde: "2024-10-01", hasta: "2026-11-30" },
@@ -371,6 +379,7 @@ const gt = {
     "9_movil_escrito_en_el_campo_nombre_(consultas)": cont.telefono_en_campo_nombre,
     "10_emails_invalidos_(filas)": cont.email_invalido,
     "11_lineas_de_tienda_anonimas": lineasAnonimas,
+    "12_personas_que_dan_la_tarjeta_online_mas_tarde_(provocan_fusiones)": tardias.size,
   },
 };
 
@@ -429,6 +438,7 @@ Periodo: ${gt.periodo.desde} a ${gt.periodo.hasta}.
 | 9 | Móvil escrito en el campo del nombre (consultas) | ${e["9_movil_escrito_en_el_campo_nombre_(consultas)"]} |
 | 10 | Emails inválidos (filas) | ${e["10_emails_invalidos_(filas)"]} |
 | 11 | Líneas de tienda anónimas | ${e["11_lineas_de_tienda_anonimas"]} |
+| 12 | Personas que empiezan a dar su tarjeta en la web más tarde (provocan fusiones de fichas) | ${e["12_personas_que_dan_la_tarjeta_online_mas_tarde_(provocan_fusiones)"]} |
 
 El archivo \`truth_rows.csv\` indica qué persona real hay detrás de cada fila. Sirve para comprobar si la resolución de identidad del CRM acierta.
 `);
