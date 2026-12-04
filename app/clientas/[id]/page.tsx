@@ -119,6 +119,24 @@ async function Ficha({ params }: Pick<PageProps<"/clientas/[id]">, "params">) {
         <p className="mt-1 text-xs text-stone-500">{ETAPAS[c.lifecycle].explicacion}</p>
       </div>
 
+      {/* Acción automática "Conseguir el email en caja" (ver /segmentos) */}
+      {c.store_only && !c.has_email && (
+        <div
+          className={`rounded-lg border p-3 text-sm ${
+            c.control_group ? "border-stone-200 bg-stone-100 text-stone-600" : "border-amber-300 bg-amber-50 text-amber-900"
+          }`}
+        >
+          {c.control_group ? (
+            <>Grupo de control de «Conseguir el email en caja»: no se le pide el email (sirve para medir el efecto).</>
+          ) : (
+            <>
+              📣 <b>Aviso para caja:</b> solo compra en tienda y no tenemos su email. Pídeselo y ofrécele una muestra de
+              Salvia Botanics.
+            </>
+          )}
+        </div>
+      )}
+
       <div className="grid grid-cols-2 gap-3 md:grid-cols-5">
         <Dato titulo="Gasto total" valor={euros(c.total_spent)} nota={c.own_brand_spent > 0 ? `${euros(c.own_brand_spent)} en marca propia` : undefined} />
         <Dato titulo="Compras" valor={c.purchases} nota="días distintos con compra" />

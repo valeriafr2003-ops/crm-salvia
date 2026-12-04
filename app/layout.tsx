@@ -21,6 +21,7 @@ export const metadata: Metadata = {
 const MENU = [
   { href: "/", texto: "Resumen" },
   { href: "/clientas", texto: "Clientas" },
+  { href: "/segmentos", texto: "Segmentos" },
   { href: "/regla", texto: "Regla de identidad" },
 ];
 

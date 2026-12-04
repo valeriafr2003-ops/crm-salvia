@@ -62,6 +62,7 @@ with agregado as (
     max(i.occurred_at) filter (where i.type <> 'consultation')    as last_purchase_at,
     min(i.occurred_at)                                            as first_interaction_at,
     max(i.occurred_at)                                            as last_interaction_at,
+    max(i.occurred_at) filter (where i.type = 'consultation')     as last_consultation_at,
     bool_or(i.channel = 'tienda')                                 as uses_store,
     bool_or(i.channel = 'web')                                    as uses_web,
     bool_or(i.channel = 'consulta')                               as uses_consultation
@@ -103,6 +104,20 @@ select
   a.uses_web,
   a.uses_consultation,
   r.next_replenishment,
+  (r.next_replenishment - current_date)                 as days_to_replenishment,
+  -- consultas: cuándo fue la última y si compró algo después
+  a.last_consultation_at,
+  (current_date - (a.last_consultation_at at time zone 'Europe/Madrid')::date) as days_since_consultation,
+  coalesce(a.last_purchase_at > a.last_consultation_at, false) as bought_after_consultation,
+  -- para la acción "conseguir el email"
+  (c.email_norm is not null)                            as has_email,
+  (coalesce(a.uses_store, false) and not coalesce(a.uses_web, false)) as store_only,
+  -- se le puede escribir por algún canal (permiso + dato)
+  ((c.consent_email and c.email_norm is not null)
+    or (c.consent_whatsapp and c.phone_norm is not null)) as can_contact,
+  -- Grupo de control (10 %): se elige "al azar" pero siempre igual para la misma ficha.
+  -- No se usa contact_id % 10 porque los números van por antigüedad y sesgarían el grupo.
+  (abs(hashtext('salvia-' || c.contact_id::text)) % 10 = 0) as control_group,
   -- Etapa de la clienta. Inactiva: 12 meses o más sin comprar ni venir
   -- (12 y no 6 porque quien solo compra solar vuelve cada verano).
   case
@@ -122,3 +137,6 @@ left join reposicion r on r.contact_id = c.contact_id;
 -- Además, la clave pública del navegador (anon) no puede ni leerlas.
 revoke all on contact_replenishment, contact_summary from anon, authenticated;
 grant select on contact_replenishment, contact_summary to service_role;
+
+-- Avisar a la API de Supabase de que hay vistas nuevas (si no, tarda en verlas).
+notify pgrst, 'reload schema';

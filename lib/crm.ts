@@ -24,6 +24,14 @@ export type ResumenClienta = {
   uses_web: boolean;
   uses_consultation: boolean;
   next_replenishment: string | null;
+  days_to_replenishment: number | null;
+  last_consultation_at: string | null;
+  days_since_consultation: number | null;
+  bought_after_consultation: boolean;
+  has_email: boolean;
+  store_only: boolean;
+  can_contact: boolean;
+  control_group: boolean;
   lifecycle: Etapa;
 };
 
