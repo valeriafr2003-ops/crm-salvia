@@ -22,6 +22,7 @@ const MENU = [
   { href: "/", texto: "Resumen" },
   { href: "/clientas", texto: "Clientas" },
   { href: "/segmentos", texto: "Segmentos" },
+  { href: "/calidad", texto: "Calidad" },
   { href: "/regla", texto: "Regla de identidad" },
 ];
 
