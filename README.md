@@ -2,6 +2,14 @@
 
 **CRM en vivo:** https://crm-salvia.vercel.app · Proyecto académico (Data Driven Marketing, ESIC). **Todos los datos son ficticios.**
 
+| Entrega | Dónde está |
+|---|---|
+| El CRM en vivo | https://crm-salvia.vercel.app |
+| El código | este repositorio (historial de commits visible) |
+| El modelo de datos | [página Modelo](https://crm-salvia.vercel.app/modelo) y el resumen de abajo |
+| El plan de activación | [docs/plan-de-activacion.md](docs/plan-de-activacion.md) |
+| El AI log | [docs/ai-log.md](docs/ai-log.md) |
+
 ## El negocio y el problema
 
 Parafarmacia Salvia es una parafarmacia de barrio en Madrid con tres canales: **tienda física**, **tienda online** y **consultas presenciales de asesoramiento** (piel, cabello, solar, bebé y nutrición). Tiene marca propia, **Salvia Botanics**.
@@ -53,6 +61,8 @@ Resultado: **1.567 fichas activas** y **4 fusiones** con rastro (motivo y fecha)
 **Lectura de negocio:** la tienda vende mucho pero no sabe a quién. Casi dos de cada tres clientas no son contactables. Por eso la primera acción es **conseguir el email en caja**.
 
 ## Activación
+
+El plan completo, con quién entra, quién queda fuera, el grupo de control y cómo se mide, está en [docs/plan-de-activacion.md](docs/plan-de-activacion.md).
 
 - **Reposición próxima** (19 clientas): se les acaba un producto en 7 días. Se calcula con la duración de cada producto y sin contar los regalos.
 - **Consulta sin compra** (27): vinieron a consulta hace 1–3 meses y no han comprado después.
